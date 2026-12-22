@@ -1,0 +1,31 @@
+# World Centroids API
+
+> Free open dataset of geographic center (centroid) coordinates for 196 world countries.
+
+## What is available
+
+- JSON: 196 countries with lat/lon, capital, population, area, continent
+- GeoJSON: FeatureCollection format for GIS tools
+- CSV: Spreadsheet-ready format
+- SQL: SQLite/PostgreSQL INSERT statements
+
+## Data endpoint
+
+https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json
+
+## Coverage
+
+196 sovereign countries and territories including Palestine and Greenland.
+Coordinate system: WGS84 (GPS standard), decimal degrees.
+
+## Methodology
+
+Area-Weighted Centroid algorithm on GADM 4.1 boundary data, WGS84 ellipsoid.
+For multi-polygon countries, area-weighted centroid of all polygons is used.
+Precision: 6 decimal places (~11 cm).
+
+## Related
+
+Main project: https://middleofcountries.github.io
+Distance calculator: https://middleofcountries.github.io/distance-between-countries/
+GitHub: https://github.com/middleofcountries/world-centroids-api
