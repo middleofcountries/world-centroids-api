@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Centroids API — Free Country Center Coordinates Dataset</title>
+<meta name="description" content="Free open dataset of geographic centers (centroids) for 196 countries. Download as JSON, GeoJSON, CSV, or SQL. No API key required.">
+<meta name="keywords" content="country centroids, geographic center coordinates, world countries json, geojson countries, country latitude longitude dataset, open data gis, country centroid api free">
+<link rel="canonical" href="https://middleofcountries.github.io/world-centroids-api/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "World Country Centroids",
+  "description": "Geographic centers (area-weighted centroids) of 196 world countries in JSON, GeoJSON, CSV, and SQL formats.",
+  "url": "https://middleofcountries.github.io/world-centroids-api/",
+  "license": "https://opensource.org/licenses/MIT",
+  "creator": {"@type": "Organization", "name": "Middle of Countries", "url": "https://middleofcountries.github.io"},
+  "distribution": [
+    {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json"},
+    {"@type": "DataDownload", "encodingFormat": "application/geo+json", "contentUrl": "https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.geojson"},
+    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.csv"}
+  ],
+  "keywords": ["geography","coordinates","countries","GIS","centroid","latitude","longitude","open data"]
+}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0d1117;--surf:#161b22;--border:#30363d;--accent:#58a6ff;--accent2:#3fb950;--text:#c9d1d9;--muted:#8b949e;--code-bg:#0d1117}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+nav{background:var(--surf);border-bottom:1px solid var(--border);padding:.85rem 1.5rem;display:flex;align-items:center;gap:1rem;position:sticky;top:0;z-index:100}
+.logo{font-weight:700;color:var(--text);text-decoration:none;font-size:1rem}.logo span{color:var(--accent2)}
+nav a{color:var(--muted);text-decoration:none;font-size:.85rem}.nav a:hover{color:var(--text)}
+.hero{background:linear-gradient(180deg,#161b22 0%,#0d1117 100%);border-bottom:1px solid var(--border);padding:4rem 1.5rem 3rem;text-align:center}
+.hero h1{font-size:clamp(1.8rem,4vw,3rem);font-weight:800;margin-bottom:.8rem;color:#fff}
+.hero h1 span{color:var(--accent2)}
+.hero p{color:var(--muted);max-width:580px;margin:0 auto 2rem;font-size:1.05rem}
+.badges{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.badge{padding:.25rem .6rem;border-radius:4px;font-size:.75rem;font-weight:600}
+.badge.green{background:#1a4731;color:#3fb950;border:1px solid #238636}
+.badge.blue{background:#1a2d4d;color:#58a6ff;border:1px solid #1f6feb}
+.badge.orange{background:#3d2a1e;color:#f0883e;border:1px solid #d1242f}
+.hero-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{padding:.65rem 1.4rem;border-radius:6px;font-weight:600;font-size:.9rem;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.5}
+.btn-green{background:#238636;color:#fff}.btn-green:hover{background:#2ea043}
+.btn-blue{background:#1f6feb;color:#fff}.btn-blue:hover{background:#388bfd}
+.btn-ghost{background:var(--surf);color:var(--text);border:1px solid var(--border)}.btn-ghost:hover{border-color:var(--accent)}
+.container{max-width:1000px;margin:0 auto;padding:3rem 1.5rem}
+h2{font-size:1.4rem;font-weight:700;color:#fff;margin-bottom:.5rem}
+.sub{color:var(--muted);margin-bottom:2rem;font-size:.92rem}
+.formats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-bottom:3rem}
+.fmt-card{background:var(--surf);border:1px solid var(--border);border-radius:8px;padding:1.3rem;transition:border-color .2s}
+.fmt-card:hover{border-color:var(--accent)}
+.fmt-top{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.fmt-icon{width:36px;height:36px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;font-weight:800}
+.fmt-name{font-weight:700;font-size:.95rem;color:#fff}
+.fmt-desc{font-size:.82rem;color:var(--muted);margin-bottom:.9rem}
+.fmt-link{display:inline-flex;align-items:center;gap:.35rem;color:var(--accent);font-size:.8rem;text-decoration:none}
+.fmt-link:hover{text-decoration:underline}
+pre{background:var(--code-bg);border:1px solid var(--border);border-radius:8px;padding:1.1rem;overflow-x:auto;font-size:.8rem;color:#a5d6ff;margin:.75rem 0}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--border);margin-bottom:1rem}
+.tab{padding:.5rem 1rem;cursor:pointer;font-size:.85rem;color:var(--muted);border-bottom:2px solid transparent;background:none;border-top:none;border-left:none;border-right:none}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent)}
+.tab-panel{display:none}.tab-panel.active{display:block}
+table{width:100%;border-collapse:collapse;font-size:.83rem;margin:1rem 0}
+th{background:var(--surf);color:var(--muted);padding:.5rem .8rem;text-align:left;font-weight:600;font-size:.75rem;text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--border)}
+td{padding:.5rem .8rem;border-bottom:1px solid #161b22;color:var(--text)}
+tr:hover td{background:rgba(255,255,255,.02)}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:1.5rem 0}
+.stat{background:var(--surf);border:1px solid var(--border);border-radius:8px;padding:1rem;text-align:center}
+.stat-n{font-size:1.8rem;font-weight:800;color:var(--accent2);font-family:monospace}
+.stat-l{font-size:.75rem;color:var(--muted);margin-top:.2rem}
+footer{background:var(--surf);border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.8rem;color:var(--muted)}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="/"><span>&lt;/&gt;</span> World Centroids API</a>
+  <a href="#formats">Formats</a>
+  <a href="#usage">Usage</a>
+  <a href="#fields">Fields</a>
+  <a href="https://github.com/middleofcountries/world-centroids-api" target="_blank">GitHub</a>
+  <a href="https://middleofcountries.github.io" target="_blank">Main Site</a>
+</nav>
+
+<div class="hero">
+  <h1>World Country<br><span>Centroids Dataset</span></h1>
+  <p>Free, open geographic center coordinates for <strong style="color:#fff">196 countries</strong>. JSON · GeoJSON · CSV · SQL. No API key. No sign-up.</p>
+  <div class="badges">
+    <span class="badge green">MIT License</span>
+    <span class="badge blue">196 Countries</span>
+    <span class="badge orange">4 Formats</span>
+    <span class="badge green">WGS84</span>
+    <span class="badge blue">No Auth Required</span>
+  </div>
+  <div class="hero-btns">
+    <a class="btn btn-green" href="https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+      Download JSON
+    </a>
+    <a class="btn btn-blue" href="https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.geojson" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+      Download GeoJSON
+    </a>
+    <a class="btn btn-ghost" href="https://github.com/middleofcountries/world-centroids-api" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+      View on GitHub
+    </a>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="stat-row">
+    <div class="stat"><div class="stat-n">196</div><div class="stat-l">Countries & Territories</div></div>
+    <div class="stat"><div class="stat-n">4</div><div class="stat-l">Data Formats</div></div>
+    <div class="stat"><div class="stat-n">6</div><div class="stat-l">Decimal Precision</div></div>
+    <div class="stat"><div class="stat-n">Free</div><div class="stat-l">No API Key</div></div>
+  </div>
+
+  <section id="formats">
+    <h2>Download Formats</h2>
+    <p class="sub">All formats contain identical data — choose what works best for your project.</p>
+    <div class="formats">
+      <div class="fmt-card">
+        <div class="fmt-top">
+          <div class="fmt-icon" style="background:#1a2d4d;color:#58a6ff">JSON</div>
+          <div class="fmt-name">JSON</div>
+        </div>
+        <div class="fmt-desc">Full dataset with all fields. Best for JavaScript, Python, Node.js web apps.</div>
+        <a class="fmt-link" href="https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          centroids.json (~100KB)
+        </a>
+      </div>
+      <div class="fmt-card">
+        <div class="fmt-top">
+          <div class="fmt-icon" style="background:#1a4731;color:#3fb950">GEO</div>
+          <div class="fmt-name">GeoJSON</div>
+        </div>
+        <div class="fmt-desc">FeatureCollection format. Direct import to QGIS, Mapbox, Leaflet, Deck.gl.</div>
+        <a class="fmt-link" href="https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.geojson" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          centroids.geojson (~120KB)
+        </a>
+      </div>
+      <div class="fmt-card">
+        <div class="fmt-top">
+          <div class="fmt-icon" style="background:#3d2a1e;color:#f0883e">CSV</div>
+          <div class="fmt-name">CSV</div>
+        </div>
+        <div class="fmt-desc">Spreadsheet-ready. Open in Excel, import into Pandas, R, or any database.</div>
+        <a class="fmt-link" href="https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.csv" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          centroids.csv (~40KB)
+        </a>
+      </div>
+      <div class="fmt-card">
+        <div class="fmt-top">
+          <div class="fmt-icon" style="background:#2d1b4d;color:#d2a8ff">SQL</div>
+          <div class="fmt-name">SQL</div>
+        </div>
+        <div class="fmt-desc">SQLite & PostgreSQL compatible INSERT statements. Ready to import into any relational DB.</div>
+        <a class="fmt-link" href="https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.sql" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          centroids.sql (~80KB)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="usage">
+    <h2>Code Examples</h2>
+    <p class="sub">Copy-paste ready. No dependencies, no API key.</p>
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('js')">JavaScript</button>
+      <button class="tab" onclick="showTab('py')">Python</button>
+      <button class="tab" onclick="showTab('curl')">cURL</button>
+      <button class="tab" onclick="showTab('r')">R</button>
+    </div>
+    <div id="tab-js" class="tab-panel active">
+<pre>const res  = await fetch('https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json');
+const data = await res.json();
+
+// Find a country
+const germany = data.countries.find(c =&gt; c.name === 'Germany');
+console.log(germany.latitude, germany.longitude); // 51.106364  10.381494
+
+// Filter by continent
+const europe = data.countries.filter(c =&gt; c.continent === 'Europe');
+
+// Sort by population
+const byPop = [...data.countries].sort((a,b) =&gt; b.population - a.population);</pre>
+    </div>
+    <div id="tab-py" class="tab-panel">
+<pre>import urllib.request, json
+
+url = 'https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json'
+with urllib.request.urlopen(url) as r:
+    data = json.loads(r.read())
+
+countries = data['countries']
+
+# Find Turkey
+turkey = next(c for c in countries if c['name'] == 'Türkiye')
+print(turkey['latitude'], turkey['longitude'])  # 39.245472  35.487361
+
+# Pandas DataFrame
+import pandas as pd
+df = pd.DataFrame(countries)
+print(df[['name','latitude','longitude','continent']].head())</pre>
+    </div>
+    <div id="tab-curl" class="tab-panel">
+<pre># Download JSON
+curl -O https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json
+
+# Download CSV
+curl -O https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.csv
+
+# Download GeoJSON
+curl -O https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.geojson
+
+# Download SQL
+curl -O https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.sql
+
+# Pretty-print first country (requires jq)
+curl -s https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json | jq '.countries[0]'</pre>
+    </div>
+    <div id="tab-r" class="tab-panel">
+<pre>library(jsonlite)
+
+url &lt;- "https://raw.githubusercontent.com/middleofcountries/world-centroids-api/main/data/centroids.json"
+data &lt;- fromJSON(url)
+countries &lt;- data$countries
+
+# Data frame operations
+europe &lt;- countries[countries$continent == "Europe", ]
+cat("European countries:", nrow(europe), "\n")
+
+# Plot with ggplot2
+library(ggplot2)
+world_map &lt;- map_data("world")
+ggplot() +
+  geom_map(data=world_map, map=world_map, aes(map_id=region), fill="lightgray") +
+  geom_point(data=countries, aes(x=longitude, y=latitude), color="red", size=1) +
+  expand_limits(x=world_map$long, y=world_map$lat)</pre>
+    </div>
+  </section>
+
+  <section id="fields" style="margin-top:2.5rem">
+    <h2>Data Fields</h2>
+    <p class="sub">Every country record contains these fields.</p>
+    <table>
+      <tr><th>Field</th><th>Type</th><th>Description</th><th>Example</th></tr>
+      <tr><td><code>name</code></td><td>string</td><td>Official country name</td><td>Germany</td></tr>
+      <tr><td><code>slug</code></td><td>string</td><td>URL-safe identifier</td><td>germany</td></tr>
+      <tr><td><code>latitude</code></td><td>number</td><td>Centroid latitude, WGS84</td><td>51.106364</td></tr>
+      <tr><td><code>longitude</code></td><td>number</td><td>Centroid longitude, WGS84</td><td>10.381494</td></tr>
+      <tr><td><code>capital</code></td><td>string</td><td>Capital city</td><td>Berlin</td></tr>
+      <tr><td><code>population</code></td><td>number</td><td>Population (2024)</td><td>83794000</td></tr>
+      <tr><td><code>area_km2</code></td><td>number</td><td>Area in km²</td><td>357114</td></tr>
+      <tr><td><code>continent</code></td><td>string</td><td>Continent</td><td>Europe</td></tr>
+      <tr><td><code>google_maps</code></td><td>string</td><td>Google Maps link</td><td><a href="#" style="color:var(--accent)">maps.google.com...</a></td></tr>
+      <tr><td><code>detail_page</code></td><td>string</td><td>Interactive detail page</td><td><a href="#" style="color:var(--accent)">middleofcountries...</a></td></tr>
+    </table>
+  </section>
+
+  <section style="margin-top:2.5rem">
+    <h2>Related Projects</h2>
+    <p class="sub">Part of the Middle of Countries open-data ecosystem.</p>
+    <div class="formats">
+      <div class="fmt-card">
+        <div class="fmt-top"><div class="fmt-icon" style="background:#1a2d4d;color:#58a6ff">🌍</div><div class="fmt-name">Middle of Countries</div></div>
+        <div class="fmt-desc">Interactive world map showing the geographic center of every country.</div>
+        <a class="fmt-link" href="https://middleofcountries.github.io" target="_blank">middleofcountries.github.io →</a>
+      </div>
+      <div class="fmt-card">
+        <div class="fmt-top"><div class="fmt-icon" style="background:#1a4731;color:#3fb950">📏</div><div class="fmt-name">Distance Calculator</div></div>
+        <div class="fmt-desc">Calculate distance between any two country centers in km or miles.</div>
+        <a class="fmt-link" href="https://middleofcountries.github.io/distance-between-countries/" target="_blank">distance-between-countries →</a>
+      </div>
+      <div class="fmt-card">
+        <div class="fmt-top"><div class="fmt-icon" style="background:#3d2a1e;color:#f0883e">🏔</div><div class="fmt-name">Pole of Inaccessibility</div></div>
+        <div class="fmt-desc">The farthest inland points from any ocean coast for every country.</div>
+        <a class="fmt-link" href="https://middleofcountries.github.io/pole-of-inaccessibility/" target="_blank">pole-of-inaccessibility →</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p><strong style="color:#fff">World Centroids API</strong> · Part of <a href="https://middleofcountries.github.io">Middle of Countries</a> · MIT License</p>
+  <p style="margin-top:.4rem"><a href="https://github.com/middleofcountries/world-centroids-api">GitHub</a> · <a href="https://github.com/middleofcountries/world-centroids-api/issues">Issues</a> · <a href="https://middleofcountries.github.io/api">API Docs</a></p>
+</footer>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
