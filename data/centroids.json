@@ -1,0 +1,3234 @@
+{
+  "_metadata": {
+    "title": "Geographic Centers of All Countries",
+    "subtitle": "Area-Weighted Centroids of World Countries — Open Academic Dataset",
+    "description": "This dataset contains the computed geographic center (centroid) of every sovereign country and major autonomous territory in the world. Each centroid is calculated as the area-weighted geometric center of the country's polygon boundary, using Natural Earth and GADM 4.1 vector boundary data on the WGS84 ellipsoid. For non-contiguous territories, the area-weighted centroid of all polygons is used.",
+    "methodology": "Boundary polygons sourced from Natural Earth (1:10m, public domain) and GADM 4.1 (academic license). Centroids computed via area-weighted polygon centroid algorithm. Coordinate system: WGS84 (EPSG:4326). See methodology page: https://middleofcountries.github.io/methodology.html",
+    "history": "Project initiated in 2008 by Mustafa Soylu with an initial dataset of approximately 20 countries, focusing on the mathematical definition of a country's geographic center. Over the years, the dataset was expanded and refined through contributions from academic researchers, geographers, and GIS specialists. By 2015, coverage had grown to 60+ countries. As of 2025, the dataset covers 195 sovereign states and territories, verified against multiple authoritative boundary sources.",
+    "keywords": [
+      "geographic center of countries",
+      "country centroid",
+      "middle of country",
+      "where is the center of",
+      "geographic center coordinates",
+      "country geographic middle point",
+      "centroid of nations",
+      "world countries coordinates",
+      "latitude longitude countries",
+      "country center map",
+      "geographic midpoint",
+      "cartographic center",
+      "country polygon centroid",
+      "WGS84 country coordinates",
+      "academic geography dataset",
+      "open geographic data",
+      "country center point",
+      "middle of the world countries",
+      "natural earth centroid",
+      "GADM centroid"
+    ],
+    "coverage": "195 sovereign states and territories",
+    "coordinate_system": "WGS84 (EPSG:4326)",
+    "precision": "6 decimal degrees (~0.11 m accuracy)",
+    "data_sources": [
+      {
+        "name": "Natural Earth",
+        "url": "https://naturalearthdata.com",
+        "license": "Public Domain",
+        "usage": "Country boundary polygons (1:10m scale)"
+      },
+      {
+        "name": "GADM 4.1",
+        "url": "https://gadm.org",
+        "license": "Academic use",
+        "usage": "Detailed administrative boundary data"
+      },
+      {
+        "name": "datasets/geo-countries",
+        "url": "https://github.com/datasets/geo-countries",
+        "license": "Open Data Commons",
+        "usage": "GeoJSON country polygon dataset"
+      }
+    ],
+    "license": {
+      "name": "Open Academic License (OAL-NC 1.0)",
+      "url": "https://middleofcountries.github.io/license.html",
+      "commercial_use": "Contact middleofcountries@gmail.com",
+      "free_for": "Academic, educational, and non-commercial use",
+      "attribution_required": true,
+      "attribution_text": "Geographic centroid data © Middle of Countries (middleofcountries.github.io), Licensed under Open Academic License (OAL-NC 1.0)"
+    },
+    "project": {
+      "name": "Middle of Countries",
+      "url": "https://middleofcountries.github.io",
+      "repository": "https://github.com/middleofcountries/middleofcountries.github.io",
+      "contact": "middleofcountries@gmail.com",
+      "created": "2008",
+      "updated": "2026",
+      "languages": 13,
+      "language_list": [
+        "English",
+        "Türkçe",
+        "Español",
+        "Français",
+        "Deutsch",
+        "Русский",
+        "中文",
+        "العربية",
+        "Português",
+        "Italiano",
+        "日本語",
+        "한국어",
+        "हिन्दी"
+      ]
+    },
+    "schema": {
+      "name": "Country name in English",
+      "slug": "URL-safe identifier used in detail page URLs",
+      "latitude": "Geographic centroid latitude (WGS84, decimal degrees)",
+      "longitude": "Geographic centroid longitude (WGS84, decimal degrees)",
+      "detail_page": "Full URL to the country's interactive map page",
+      "maps": {
+        "google": "Google Maps link opening at the centroid",
+        "openstreetmap": "OpenStreetMap link opening at the centroid",
+        "apple": "Apple Maps link opening at the centroid"
+      }
+    },
+    "generated": "2026-12-02T09:03:20Z",
+    "total_countries": 196
+  },
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "slug": "afghanistan",
+      "latitude": 33.836267,
+      "longitude": 66.008448,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-afghanistan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=33.836267,66.008448",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=33.836267&mlon=66.008448&zoom=5",
+        "apple": "https://maps.apple.com/?ll=33.836267,66.008448&z=5"
+      },
+      "capital": "Kabul",
+      "population": 43884000,
+      "area_km2": 652230,
+      "continent": "Asia"
+    },
+    {
+      "name": "Albania",
+      "slug": "albania",
+      "latitude": 41.142482,
+      "longitude": 20.053819,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-albania.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=41.142482,20.053819",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=41.142482&mlon=20.053819&zoom=5",
+        "apple": "https://maps.apple.com/?ll=41.142482,20.053819&z=5"
+      },
+      "capital": "Tirana",
+      "population": 2777689,
+      "area_km2": 28748,
+      "continent": "Europe"
+    },
+    {
+      "name": "Algeria",
+      "slug": "algeria",
+      "latitude": 28.14889,
+      "longitude": 2.653091,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-algeria.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=28.14889,2.653091",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=28.14889&mlon=2.653091&zoom=5",
+        "apple": "https://maps.apple.com/?ll=28.14889,2.653091&z=5"
+      },
+      "capital": "Algiers",
+      "population": 45606480,
+      "area_km2": 2381741,
+      "continent": "Africa"
+    },
+    {
+      "name": "Andorra",
+      "slug": "andorra",
+      "latitude": 42.541327,
+      "longitude": 1.560756,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-andorra.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=42.541327,1.560756",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=42.541327&mlon=1.560756&zoom=5",
+        "apple": "https://maps.apple.com/?ll=42.541327,1.560756&z=5"
+      },
+      "capital": "Andorra la Vella",
+      "population": 77543,
+      "area_km2": 468,
+      "continent": "Europe"
+    },
+    {
+      "name": "Angola",
+      "slug": "angola",
+      "latitude": -12.292316,
+      "longitude": 17.536985,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-angola.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-12.292316,17.536985",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-12.292316&mlon=17.536985&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-12.292316,17.536985&z=5"
+      },
+      "capital": "Luanda",
+      "population": 35588987,
+      "area_km2": 1246700,
+      "continent": "Africa"
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "slug": "antigua-and-barbuda",
+      "latitude": 17.284096,
+      "longitude": -61.792184,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-antigua-and-barbuda.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=17.284096,-61.792184",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=17.284096&mlon=-61.792184&zoom=5",
+        "apple": "https://maps.apple.com/?ll=17.284096,-61.792184&z=5"
+      },
+      "capital": "Saint John's",
+      "population": 93219,
+      "area_km2": 442,
+      "continent": "North America"
+    },
+    {
+      "name": "Argentina",
+      "slug": "argentina",
+      "latitude": -35.378679,
+      "longitude": -65.173077,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-argentina.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-35.378679,-65.173077",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-35.378679&mlon=-65.173077&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-35.378679,-65.173077&z=5"
+      },
+      "capital": "Buenos Aires",
+      "population": 46654581,
+      "area_km2": 2780400,
+      "continent": "South America"
+    },
+    {
+      "name": "Armenia",
+      "slug": "armenia",
+      "latitude": 40.289009,
+      "longitude": 44.932425,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-armenia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=40.289009,44.932425",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=40.289009&mlon=44.932425&zoom=5",
+        "apple": "https://maps.apple.com/?ll=40.289009,44.932425&z=5"
+      },
+      "capital": "Yerevan",
+      "population": 2777970,
+      "area_km2": 29743,
+      "continent": "Asia"
+    },
+    {
+      "name": "Australia",
+      "slug": "australia",
+      "latitude": -25.732311,
+      "longitude": 134.491119,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-australia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-25.732311,134.491119",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-25.732311&mlon=134.491119&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-25.732311,134.491119&z=5"
+      },
+      "capital": "Canberra",
+      "population": 26461166,
+      "area_km2": 7692024,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Austria",
+      "slug": "austria",
+      "latitude": 47.585657,
+      "longitude": 14.130673,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-austria.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=47.585657,14.130673",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=47.585657&mlon=14.130673&zoom=5",
+        "apple": "https://maps.apple.com/?ll=47.585657,14.130673&z=5"
+      },
+      "capital": "Vienna",
+      "population": 9104772,
+      "area_km2": 83871,
+      "continent": "Europe"
+    },
+    {
+      "name": "Azerbaijan",
+      "slug": "azerbaijan",
+      "latitude": 40.28926,
+      "longitude": 47.541278,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-azerbaijan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=40.28926,47.541278",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=40.28926&mlon=47.541278&zoom=5",
+        "apple": "https://maps.apple.com/?ll=40.28926,47.541278&z=5"
+      },
+      "capital": "Baku",
+      "population": 10412651,
+      "area_km2": 86600,
+      "continent": "Asia"
+    },
+    {
+      "name": "Bahamas",
+      "slug": "bahamas",
+      "latitude": 24.223986,
+      "longitude": -76.551494,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bahamas.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=24.223986,-76.551494",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=24.223986&mlon=-76.551494&zoom=5",
+        "apple": "https://maps.apple.com/?ll=24.223986,-76.551494&z=5"
+      },
+      "capital": "Nassau",
+      "population": 412623,
+      "area_km2": 13943,
+      "continent": "North America"
+    },
+    {
+      "name": "Bahrain",
+      "slug": "bahrain",
+      "latitude": 26.035519,
+      "longitude": 50.563496,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bahrain.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=26.035519,50.563496",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=26.035519&mlon=50.563496&zoom=5",
+        "apple": "https://maps.apple.com/?ll=26.035519,50.563496&z=5"
+      },
+      "capital": "Manama",
+      "population": 1463265,
+      "area_km2": 765,
+      "continent": "Asia"
+    },
+    {
+      "name": "Bangladesh",
+      "slug": "bangladesh",
+      "latitude": 23.845678,
+      "longitude": 90.242,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bangladesh.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=23.845678,90.242",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=23.845678&mlon=90.242&zoom=5",
+        "apple": "https://maps.apple.com/?ll=23.845678,90.242&z=5"
+      },
+      "capital": "Dhaka",
+      "population": 172954319,
+      "area_km2": 147570,
+      "continent": "Asia"
+    },
+    {
+      "name": "Barbados",
+      "slug": "barbados",
+      "latitude": 13.181054,
+      "longitude": -59.561218,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-barbados.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=13.181054,-59.561218",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=13.181054&mlon=-59.561218&zoom=5",
+        "apple": "https://maps.apple.com/?ll=13.181054,-59.561218&z=5"
+      },
+      "capital": "Bridgetown",
+      "population": 281200,
+      "area_km2": 430,
+      "continent": "North America"
+    },
+    {
+      "name": "Belarus",
+      "slug": "belarus",
+      "latitude": 53.53188,
+      "longitude": 28.033567,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-belarus.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=53.53188,28.033567",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=53.53188&mlon=28.033567&zoom=5",
+        "apple": "https://maps.apple.com/?ll=53.53188,28.033567&z=5"
+      },
+      "capital": "Minsk",
+      "population": 9535420,
+      "area_km2": 207600,
+      "continent": "Europe"
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgium",
+      "latitude": 50.637462,
+      "longitude": 4.639961,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-belgium.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=50.637462,4.639961",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=50.637462&mlon=4.639961&zoom=5",
+        "apple": "https://maps.apple.com/?ll=50.637462,4.639961&z=5"
+      },
+      "capital": "Brussels",
+      "population": 11590846,
+      "area_km2": 30528,
+      "continent": "Europe"
+    },
+    {
+      "name": "Belize",
+      "slug": "belize",
+      "latitude": 17.208319,
+      "longitude": -88.693889,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-belize.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=17.208319,-88.693889",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=17.208319&mlon=-88.693889&zoom=5",
+        "apple": "https://maps.apple.com/?ll=17.208319,-88.693889&z=5"
+      },
+      "capital": "Belmopan",
+      "population": 441471,
+      "area_km2": 22966,
+      "continent": "North America"
+    },
+    {
+      "name": "Benin",
+      "slug": "benin",
+      "latitude": 9.641217,
+      "longitude": 2.328741,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-benin.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=9.641217,2.328741",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=9.641217&mlon=2.328741&zoom=5",
+        "apple": "https://maps.apple.com/?ll=9.641217,2.328741&z=5"
+      },
+      "capital": "Porto-Novo",
+      "population": 13712828,
+      "area_km2": 112622,
+      "continent": "Africa"
+    },
+    {
+      "name": "Bhutan",
+      "slug": "bhutan",
+      "latitude": 27.421509,
+      "longitude": 90.406688,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bhutan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=27.421509,90.406688",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=27.421509&mlon=90.406688&zoom=5",
+        "apple": "https://maps.apple.com/?ll=27.421509,90.406688&z=5"
+      },
+      "capital": "Thimphu",
+      "population": 787424,
+      "area_km2": 38394,
+      "continent": "Asia"
+    },
+    {
+      "name": "Bolivia",
+      "slug": "bolivia",
+      "latitude": -16.706877,
+      "longitude": -64.684754,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bolivia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-16.706877,-64.684754",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-16.706877&mlon=-64.684754&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-16.706877,-64.684754&z=5"
+      },
+      "capital": "Sucre",
+      "population": 12388571,
+      "area_km2": 1098581,
+      "continent": "South America"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "slug": "bosnia-and-herzegovina",
+      "latitude": 44.171734,
+      "longitude": 17.773408,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bosnia-and-herzegovina.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=44.171734,17.773408",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=44.171734&mlon=17.773408&zoom=5",
+        "apple": "https://maps.apple.com/?ll=44.171734,17.773408&z=5"
+      },
+      "capital": "Sarajevo",
+      "population": 3210847,
+      "area_km2": 51197,
+      "continent": "Europe"
+    },
+    {
+      "name": "Botswana",
+      "slug": "botswana",
+      "latitude": -22.185772,
+      "longitude": 23.798987,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-botswana.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-22.185772,23.798987",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-22.185772&mlon=23.798987&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-22.185772,23.798987&z=5"
+      },
+      "capital": "Gaborone",
+      "population": 2630296,
+      "area_km2": 581730,
+      "continent": "Africa"
+    },
+    {
+      "name": "Brazil",
+      "slug": "brazil",
+      "latitude": -10.780859,
+      "longitude": -53.092482,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-brazil.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-10.780859,-53.092482",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-10.780859&mlon=-53.092482&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-10.780859,-53.092482&z=5"
+      },
+      "capital": "Brasília",
+      "population": 215313498,
+      "area_km2": 8515767,
+      "continent": "South America"
+    },
+    {
+      "name": "Brunei",
+      "slug": "brunei",
+      "latitude": 4.5165,
+      "longitude": 114.727246,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-brunei.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=4.5165,114.727246",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=4.5165&mlon=114.727246&zoom=5",
+        "apple": "https://maps.apple.com/?ll=4.5165,114.727246&z=5"
+      },
+      "capital": "Bandar Seri Begawan",
+      "population": 449002,
+      "area_km2": 5765,
+      "continent": "Asia"
+    },
+    {
+      "name": "Bulgaria",
+      "slug": "bulgaria",
+      "latitude": 42.768523,
+      "longitude": 25.217513,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-bulgaria.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=42.768523,25.217513",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=42.768523&mlon=25.217513&zoom=5",
+        "apple": "https://maps.apple.com/?ll=42.768523,25.217513&z=5"
+      },
+      "capital": "Sofia",
+      "population": 6519789,
+      "area_km2": 110879,
+      "continent": "Europe"
+    },
+    {
+      "name": "Burkina Faso",
+      "slug": "burkina-faso",
+      "latitude": 12.269554,
+      "longitude": -1.755528,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-burkina-faso.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=12.269554,-1.755528",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=12.269554&mlon=-1.755528&zoom=5",
+        "apple": "https://maps.apple.com/?ll=12.269554,-1.755528&z=5"
+      },
+      "capital": "Ouagadougou",
+      "population": 22489166,
+      "area_km2": 274222,
+      "continent": "Africa"
+    },
+    {
+      "name": "Burundi",
+      "slug": "burundi",
+      "latitude": -3.357425,
+      "longitude": 29.875083,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-burundi.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-3.357425,29.875083",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-3.357425&mlon=29.875083&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-3.357425,29.875083&z=5"
+      },
+      "capital": "Gitega",
+      "population": 12889576,
+      "area_km2": 27834,
+      "continent": "Africa"
+    },
+    {
+      "name": "Cabo Verde",
+      "slug": "cabo-verde",
+      "latitude": 15.945152,
+      "longitude": -23.975655,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-cabo-verde.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.945152,-23.975655",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.945152&mlon=-23.975655&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.945152,-23.975655&z=5"
+      },
+      "capital": "Praia",
+      "population": 593149,
+      "area_km2": 4033,
+      "continent": "Africa"
+    },
+    {
+      "name": "Cambodia",
+      "slug": "cambodia",
+      "latitude": 12.715562,
+      "longitude": 104.902804,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-cambodia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=12.715562,104.902804",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=12.715562&mlon=104.902804&zoom=5",
+        "apple": "https://maps.apple.com/?ll=12.715562,104.902804&z=5"
+      },
+      "capital": "Phnom Penh",
+      "population": 16767842,
+      "area_km2": 181035,
+      "continent": "Asia"
+    },
+    {
+      "name": "Cameroon",
+      "slug": "cameroon",
+      "latitude": 5.693058,
+      "longitude": 12.736984,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-cameroon.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=5.693058,12.736984",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=5.693058&mlon=12.736984&zoom=5",
+        "apple": "https://maps.apple.com/?ll=5.693058,12.736984&z=5"
+      },
+      "capital": "Yaoundé",
+      "population": 28647293,
+      "area_km2": 475442,
+      "continent": "Africa"
+    },
+    {
+      "name": "Canada",
+      "slug": "canada",
+      "latitude": 61.376351,
+      "longitude": -98.293713,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-canada.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=61.376351,-98.293713",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=61.376351&mlon=-98.293713&zoom=5",
+        "apple": "https://maps.apple.com/?ll=61.376351,-98.293713&z=5"
+      },
+      "capital": "Ottawa",
+      "population": 38781292,
+      "area_km2": 9984670,
+      "continent": "North America"
+    },
+    {
+      "name": "Central African Republic",
+      "slug": "central-african-republic",
+      "latitude": 6.566322,
+      "longitude": 20.464809,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-central-african-republic.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=6.566322,20.464809",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=6.566322&mlon=20.464809&zoom=5",
+        "apple": "https://maps.apple.com/?ll=6.566322,20.464809&z=5"
+      },
+      "capital": "Bangui",
+      "population": 5579144,
+      "area_km2": 622984,
+      "continent": "Africa"
+    },
+    {
+      "name": "Chad",
+      "slug": "chad",
+      "latitude": 15.333078,
+      "longitude": 18.646251,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-chad.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.333078,18.646251",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.333078&mlon=18.646251&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.333078,18.646251&z=5"
+      },
+      "capital": "N'Djamena",
+      "population": 17963211,
+      "area_km2": 1284000,
+      "continent": "Africa"
+    },
+    {
+      "name": "Chile",
+      "slug": "chile",
+      "latitude": -37.743607,
+      "longitude": -71.364375,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-chile.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-37.743607,-71.364375",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-37.743607&mlon=-71.364375&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-37.743607,-71.364375&z=5"
+      },
+      "capital": "Santiago",
+      "population": 19629590,
+      "area_km2": 756102,
+      "continent": "South America"
+    },
+    {
+      "name": "China",
+      "slug": "china",
+      "latitude": 36.559273,
+      "longitude": 103.832592,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-china.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=36.559273,103.832592",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=36.559273&mlon=103.832592&zoom=5",
+        "apple": "https://maps.apple.com/?ll=36.559273,103.832592&z=5"
+      },
+      "capital": "Beijing",
+      "population": 1409670000,
+      "area_km2": 9596960,
+      "continent": "Asia"
+    },
+    {
+      "name": "Colombia",
+      "slug": "colombia",
+      "latitude": 3.909413,
+      "longitude": -73.083842,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-colombia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=3.909413,-73.083842",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=3.909413&mlon=-73.083842&zoom=5",
+        "apple": "https://maps.apple.com/?ll=3.909413,-73.083842&z=5"
+      },
+      "capital": "Bogotá",
+      "population": 52215503,
+      "area_km2": 1141748,
+      "continent": "South America"
+    },
+    {
+      "name": "Comoros",
+      "slug": "comoros",
+      "latitude": -11.884217,
+      "longitude": 43.680164,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-comoros.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-11.884217,43.680164",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-11.884217&mlon=43.680164&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-11.884217,43.680164&z=5"
+      },
+      "capital": "Moroni",
+      "population": 888451,
+      "area_km2": 1861,
+      "continent": "Africa"
+    },
+    {
+      "name": "Congo (Congo-Brazzaville)",
+      "slug": "congo-congo-brazzaville",
+      "latitude": -0.83888,
+      "longitude": 15.218336,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-congo-congo-brazzaville.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-0.83888,15.218336",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-0.83888&mlon=15.218336&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-0.83888,15.218336&z=5"
+      },
+      "capital": "Brazzaville",
+      "population": 5797805,
+      "area_km2": 342000,
+      "continent": "Africa"
+    },
+    {
+      "name": "Costa Rica",
+      "slug": "costa-rica",
+      "latitude": 9.973437,
+      "longitude": -84.193528,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-costa-rica.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=9.973437,-84.193528",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=9.973437&mlon=-84.193528&zoom=5",
+        "apple": "https://maps.apple.com/?ll=9.973437,-84.193528&z=5"
+      },
+      "capital": "San José",
+      "population": 5212173,
+      "area_km2": 51100,
+      "continent": "North America"
+    },
+    {
+      "name": "Croatia",
+      "slug": "croatia",
+      "latitude": 45.067505,
+      "longitude": 16.395725,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-croatia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=45.067505,16.395725",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=45.067505&mlon=16.395725&zoom=5",
+        "apple": "https://maps.apple.com/?ll=45.067505,16.395725&z=5"
+      },
+      "capital": "Zagreb",
+      "population": 3862305,
+      "area_km2": 56594,
+      "continent": "Europe"
+    },
+    {
+      "name": "Cuba",
+      "slug": "cuba",
+      "latitude": 21.625298,
+      "longitude": -79.035212,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-cuba.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=21.625298,-79.035212",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=21.625298&mlon=-79.035212&zoom=5",
+        "apple": "https://maps.apple.com/?ll=21.625298,-79.035212&z=5"
+      },
+      "capital": "Havana",
+      "population": 11212191,
+      "area_km2": 109884,
+      "continent": "North America"
+    },
+    {
+      "name": "Cyprus",
+      "slug": "cyprus",
+      "latitude": 34.915217,
+      "longitude": 32.989992,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-cyprus.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=34.915217,32.989992",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=34.915217&mlon=32.989992&zoom=5",
+        "apple": "https://maps.apple.com/?ll=34.915217,32.989992&z=5"
+      },
+      "capital": "Nicosia",
+      "population": 1251488,
+      "area_km2": 9251,
+      "continent": "Europe"
+    },
+    {
+      "name": "Czechia",
+      "slug": "czechia",
+      "latitude": 49.732448,
+      "longitude": 15.314103,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-czechia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=49.732448,15.314103",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=49.732448&mlon=15.314103&zoom=5",
+        "apple": "https://maps.apple.com/?ll=49.732448,15.314103&z=5"
+      },
+      "capital": "Prague",
+      "population": 10827529,
+      "area_km2": 78866,
+      "continent": "Europe"
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "slug": "democratic-republic-of-the-congo",
+      "latitude": -2.8798,
+      "longitude": 23.645114,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-democratic-republic-of-the-congo.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-2.8798,23.645114",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-2.8798&mlon=23.645114&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-2.8798,23.645114&z=5"
+      },
+      "capital": "Kinshasa",
+      "population": 102262808,
+      "area_km2": 2344858,
+      "continent": "Africa"
+    },
+    {
+      "name": "Denmark",
+      "slug": "denmark",
+      "latitude": 55.965377,
+      "longitude": 10.05139,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-denmark.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=55.965377,10.05139",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=55.965377&mlon=10.05139&zoom=5",
+        "apple": "https://maps.apple.com/?ll=55.965377,10.05139&z=5"
+      },
+      "capital": "Copenhagen",
+      "population": 5932654,
+      "area_km2": 43094,
+      "continent": "Europe"
+    },
+    {
+      "name": "Djibouti",
+      "slug": "djibouti",
+      "latitude": 11.750156,
+      "longitude": 42.566454,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-djibouti.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=11.750156,42.566454",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=11.750156&mlon=42.566454&zoom=5",
+        "apple": "https://maps.apple.com/?ll=11.750156,42.566454&z=5"
+      },
+      "capital": "Djibouti",
+      "population": 1136455,
+      "area_km2": 23200,
+      "continent": "Africa"
+    },
+    {
+      "name": "Dominica",
+      "slug": "dominica",
+      "latitude": 15.436441,
+      "longitude": -61.356918,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-dominica.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.436441,-61.356918",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.436441&mlon=-61.356918&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.436441,-61.356918&z=5"
+      },
+      "capital": "Roseau",
+      "population": 72737,
+      "area_km2": 750,
+      "continent": "North America"
+    },
+    {
+      "name": "Dominican Republic",
+      "slug": "dominican-republic",
+      "latitude": 18.896366,
+      "longitude": -70.496587,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-dominican-republic.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=18.896366,-70.496587",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=18.896366&mlon=-70.496587&zoom=5",
+        "apple": "https://maps.apple.com/?ll=18.896366,-70.496587&z=5"
+      },
+      "capital": "Santo Domingo",
+      "population": 11228821,
+      "area_km2": 48671,
+      "continent": "North America"
+    },
+    {
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "latitude": -1.426241,
+      "longitude": -78.772282,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-ecuador.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-1.426241,-78.772282",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-1.426241&mlon=-78.772282&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-1.426241,-78.772282&z=5"
+      },
+      "capital": "Quito",
+      "population": 18001000,
+      "area_km2": 283561,
+      "continent": "South America"
+    },
+    {
+      "name": "Egypt",
+      "slug": "egypt",
+      "latitude": 26.49292,
+      "longitude": 29.861209,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-egypt.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=26.49292,29.861209",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=26.49292&mlon=29.861209&zoom=5",
+        "apple": "https://maps.apple.com/?ll=26.49292,29.861209&z=5"
+      },
+      "capital": "Cairo",
+      "population": 105914499,
+      "area_km2": 1002450,
+      "continent": "Africa"
+    },
+    {
+      "name": "El Salvador",
+      "slug": "el-salvador",
+      "latitude": 13.73585,
+      "longitude": -88.871033,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-el-salvador.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=13.73585,-88.871033",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=13.73585&mlon=-88.871033&zoom=5",
+        "apple": "https://maps.apple.com/?ll=13.73585,-88.871033&z=5"
+      },
+      "capital": "San Salvador",
+      "population": 6336392,
+      "area_km2": 21041,
+      "continent": "North America"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "slug": "equatorial-guinea",
+      "latitude": 1.706961,
+      "longitude": 10.332886,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-equatorial-guinea.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=1.706961,10.332886",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=1.706961&mlon=10.332886&zoom=5",
+        "apple": "https://maps.apple.com/?ll=1.706961,10.332886&z=5"
+      },
+      "capital": "Malabo",
+      "population": 1497888,
+      "area_km2": 28051,
+      "continent": "Africa"
+    },
+    {
+      "name": "Eritrea",
+      "slug": "eritrea",
+      "latitude": 15.357514,
+      "longitude": 38.852944,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-eritrea.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.357514,38.852944",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.357514&mlon=38.852944&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.357514,38.852944&z=5"
+      },
+      "capital": "Asmara",
+      "population": 3748901,
+      "area_km2": 117600,
+      "continent": "Africa"
+    },
+    {
+      "name": "Estonia",
+      "slug": "estonia",
+      "latitude": 58.671014,
+      "longitude": 25.535793,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-estonia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=58.671014,25.535793",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=58.671014&mlon=25.535793&zoom=5",
+        "apple": "https://maps.apple.com/?ll=58.671014,25.535793&z=5"
+      },
+      "capital": "Tallinn",
+      "population": 1322765,
+      "area_km2": 45228,
+      "continent": "Europe"
+    },
+    {
+      "name": "Eswatini",
+      "slug": "eswatini",
+      "latitude": -26.561914,
+      "longitude": 31.480024,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-eswatini.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-26.561914,31.480024",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-26.561914&mlon=31.480024&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-26.561914,31.480024&z=5"
+      },
+      "capital": "Mbabane",
+      "population": 1202047,
+      "area_km2": 17364,
+      "continent": "Africa"
+    },
+    {
+      "name": "Ethiopia",
+      "slug": "ethiopia",
+      "latitude": 8.622952,
+      "longitude": 39.600551,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-ethiopia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=8.622952,39.600551",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=8.622952&mlon=39.600551&zoom=5",
+        "apple": "https://maps.apple.com/?ll=8.622952,39.600551&z=5"
+      },
+      "capital": "Addis Ababa",
+      "population": 128691692,
+      "area_km2": 1104300,
+      "continent": "Africa"
+    },
+    {
+      "name": "Fiji",
+      "slug": "fiji",
+      "latitude": -17.447562,
+      "longitude": 163.407882,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-fiji.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-17.447562,163.407882",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-17.447562&mlon=163.407882&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-17.447562,163.407882&z=5"
+      },
+      "capital": "Suva",
+      "population": 929741,
+      "area_km2": 18274,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Finland",
+      "slug": "finland",
+      "latitude": 64.495359,
+      "longitude": 26.270795,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-finland.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=64.495359,26.270795",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=64.495359&mlon=26.270795&zoom=5",
+        "apple": "https://maps.apple.com/?ll=64.495359,26.270795&z=5"
+      },
+      "capital": "Helsinki",
+      "population": 5545475,
+      "area_km2": 338435,
+      "continent": "Europe"
+    },
+    {
+      "name": "France",
+      "slug": "france",
+      "latitude": 46.2276,
+      "longitude": 2.2137,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-france.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=46.2276,2.2137",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=46.2276&mlon=2.2137&zoom=5",
+        "apple": "https://maps.apple.com/?ll=46.2276,2.2137&z=5"
+      },
+      "capital": "Paris",
+      "population": 68042591,
+      "area_km2": 551695,
+      "continent": "Europe"
+    },
+    {
+      "name": "Gabon",
+      "slug": "gabon",
+      "latitude": -0.591656,
+      "longitude": 11.789569,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-gabon.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-0.591656,11.789569",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-0.591656&mlon=11.789569&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-0.591656,11.789569&z=5"
+      },
+      "capital": "Libreville",
+      "population": 2388992,
+      "area_km2": 267668,
+      "continent": "Africa"
+    },
+    {
+      "name": "Gambia",
+      "slug": "gambia",
+      "latitude": 13.449729,
+      "longitude": -15.397582,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-gambia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=13.449729,-15.397582",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=13.449729&mlon=-15.397582&zoom=5",
+        "apple": "https://maps.apple.com/?ll=13.449729,-15.397582&z=5"
+      },
+      "capital": "Banjul",
+      "population": 2705992,
+      "area_km2": 11295,
+      "continent": "Africa"
+    },
+    {
+      "name": "Georgia",
+      "slug": "georgia",
+      "latitude": 42.168801,
+      "longitude": 43.507526,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-georgia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=42.168801,43.507526",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=42.168801&mlon=43.507526&zoom=5",
+        "apple": "https://maps.apple.com/?ll=42.168801,43.507526&z=5"
+      },
+      "capital": "Tbilisi",
+      "population": 3728573,
+      "area_km2": 69700,
+      "continent": "Asia"
+    },
+    {
+      "name": "Germany",
+      "slug": "germany",
+      "latitude": 51.106364,
+      "longitude": 10.381494,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-germany.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=51.106364,10.381494",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=51.106364&mlon=10.381494&zoom=5",
+        "apple": "https://maps.apple.com/?ll=51.106364,10.381494&z=5"
+      },
+      "capital": "Berlin",
+      "population": 83794000,
+      "area_km2": 357114,
+      "continent": "Europe"
+    },
+    {
+      "name": "Ghana",
+      "slug": "ghana",
+      "latitude": 7.953955,
+      "longitude": -1.216524,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-ghana.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=7.953955,-1.216524",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=7.953955&mlon=-1.216524&zoom=5",
+        "apple": "https://maps.apple.com/?ll=7.953955,-1.216524&z=5"
+      },
+      "capital": "Accra",
+      "population": 33475870,
+      "area_km2": 238533,
+      "continent": "Africa"
+    },
+    {
+      "name": "Greece",
+      "slug": "greece",
+      "latitude": 39.051181,
+      "longitude": 22.974819,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-greece.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=39.051181,22.974819",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=39.051181&mlon=22.974819&zoom=5",
+        "apple": "https://maps.apple.com/?ll=39.051181,22.974819&z=5"
+      },
+      "capital": "Athens",
+      "population": 10718565,
+      "area_km2": 131957,
+      "continent": "Europe"
+    },
+    {
+      "name": "Greenland",
+      "slug": "greenland",
+      "latitude": 74.735991,
+      "longitude": -41.345739,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-greenland.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=74.735991,-41.345739",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=74.735991&mlon=-41.345739&zoom=5",
+        "apple": "https://maps.apple.com/?ll=74.735991,-41.345739&z=5"
+      }
+    },
+    {
+      "name": "Grenada",
+      "slug": "grenada",
+      "latitude": 12.153373,
+      "longitude": -61.656682,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-grenada.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=12.153373,-61.656682",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=12.153373&mlon=-61.656682&zoom=5",
+        "apple": "https://maps.apple.com/?ll=12.153373,-61.656682&z=5"
+      },
+      "capital": "Saint George's",
+      "population": 125438,
+      "area_km2": 344,
+      "continent": "North America"
+    },
+    {
+      "name": "Guatemala",
+      "slug": "guatemala",
+      "latitude": 15.696016,
+      "longitude": -90.360157,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-guatemala.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.696016,-90.360157",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.696016&mlon=-90.360157&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.696016,-90.360157&z=5"
+      },
+      "capital": "Guatemala City",
+      "population": 17843908,
+      "area_km2": 108889,
+      "continent": "North America"
+    },
+    {
+      "name": "Guinea",
+      "slug": "guinea",
+      "latitude": 10.434649,
+      "longitude": -10.943061,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-guinea.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=10.434649,-10.943061",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=10.434649&mlon=-10.943061&zoom=5",
+        "apple": "https://maps.apple.com/?ll=10.434649,-10.943061&z=5"
+      },
+      "capital": "Conakry",
+      "population": 13531906,
+      "area_km2": 245857,
+      "continent": "Africa"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "slug": "guinea-bissau",
+      "latitude": 12.026922,
+      "longitude": -14.977514,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-guinea-bissau.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=12.026922,-14.977514",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=12.026922&mlon=-14.977514&zoom=5",
+        "apple": "https://maps.apple.com/?ll=12.026922,-14.977514&z=5"
+      },
+      "capital": "Bissau",
+      "population": 2026778,
+      "area_km2": 36125,
+      "continent": "Africa"
+    },
+    {
+      "name": "Guyana",
+      "slug": "guyana",
+      "latitude": 4.793462,
+      "longitude": -58.980115,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-guyana.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=4.793462,-58.980115",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=4.793462&mlon=-58.980115&zoom=5",
+        "apple": "https://maps.apple.com/?ll=4.793462,-58.980115&z=5"
+      },
+      "capital": "Georgetown",
+      "population": 813834,
+      "area_km2": 214969,
+      "continent": "South America"
+    },
+    {
+      "name": "Haiti",
+      "slug": "haiti",
+      "latitude": 18.938371,
+      "longitude": -72.690874,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-haiti.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=18.938371,-72.690874",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=18.938371&mlon=-72.690874&zoom=5",
+        "apple": "https://maps.apple.com/?ll=18.938371,-72.690874&z=5"
+      },
+      "capital": "Port-au-Prince",
+      "population": 11724763,
+      "area_km2": 27750,
+      "continent": "North America"
+    },
+    {
+      "name": "Honduras",
+      "slug": "honduras",
+      "latitude": 14.821009,
+      "longitude": -86.625227,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-honduras.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=14.821009,-86.625227",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=14.821009&mlon=-86.625227&zoom=5",
+        "apple": "https://maps.apple.com/?ll=14.821009,-86.625227&z=5"
+      },
+      "capital": "Tegucigalpa",
+      "population": 10593798,
+      "area_km2": 112492,
+      "continent": "North America"
+    },
+    {
+      "name": "Hungary",
+      "slug": "hungary",
+      "latitude": 47.163244,
+      "longitude": 19.396759,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-hungary.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=47.163244,19.396759",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=47.163244&mlon=19.396759&zoom=5",
+        "apple": "https://maps.apple.com/?ll=47.163244,19.396759&z=5"
+      },
+      "capital": "Budapest",
+      "population": 9967308,
+      "area_km2": 93028,
+      "continent": "Europe"
+    },
+    {
+      "name": "Iceland",
+      "slug": "iceland",
+      "latitude": 64.998316,
+      "longitude": -18.596446,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-iceland.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=64.998316,-18.596446",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=64.998316&mlon=-18.596446&zoom=5",
+        "apple": "https://maps.apple.com/?ll=64.998316,-18.596446&z=5"
+      },
+      "capital": "Reykjavik",
+      "population": 376248,
+      "area_km2": 103000,
+      "continent": "Europe"
+    },
+    {
+      "name": "India",
+      "slug": "india",
+      "latitude": 22.887986,
+      "longitude": 79.607122,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-india.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=22.887986,79.607122",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=22.887986&mlon=79.607122&zoom=5",
+        "apple": "https://maps.apple.com/?ll=22.887986,79.607122&z=5"
+      },
+      "capital": "New Delhi",
+      "population": 1428627663,
+      "area_km2": 3287263,
+      "continent": "Asia"
+    },
+    {
+      "name": "Indonesia",
+      "slug": "indonesia",
+      "latitude": -2.222961,
+      "longitude": 117.270434,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-indonesia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-2.222961,117.270434",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-2.222961&mlon=117.270434&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-2.222961,117.270434&z=5"
+      },
+      "capital": "Jakarta",
+      "population": 277534122,
+      "area_km2": 1904569,
+      "continent": "Asia"
+    },
+    {
+      "name": "Iran",
+      "slug": "iran",
+      "latitude": 32.570678,
+      "longitude": 54.276947,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-iran.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=32.570678,54.276947",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=32.570678&mlon=54.276947&zoom=5",
+        "apple": "https://maps.apple.com/?ll=32.570678,54.276947&z=5"
+      },
+      "capital": "Tehran",
+      "population": 87923432,
+      "area_km2": 1648195,
+      "continent": "Asia"
+    },
+    {
+      "name": "Iraq",
+      "slug": "iraq",
+      "latitude": 33.039804,
+      "longitude": 43.744977,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-iraq.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=33.039804,43.744977",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=33.039804&mlon=43.744977&zoom=5",
+        "apple": "https://maps.apple.com/?ll=33.039804,43.744977&z=5"
+      },
+      "capital": "Baghdad",
+      "population": 42164965,
+      "area_km2": 438317,
+      "continent": "Asia"
+    },
+    {
+      "name": "Ireland",
+      "slug": "ireland",
+      "latitude": 53.178221,
+      "longitude": -8.145044,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-ireland.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=53.178221,-8.145044",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=53.178221&mlon=-8.145044&zoom=5",
+        "apple": "https://maps.apple.com/?ll=53.178221,-8.145044&z=5"
+      },
+      "capital": "Dublin",
+      "population": 5056935,
+      "area_km2": 70273,
+      "continent": "Europe"
+    },
+    {
+      "name": "Israel",
+      "slug": "israel",
+      "latitude": 31.447612,
+      "longitude": 34.997009,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-israel.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=31.447612,34.997009",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=31.447612&mlon=34.997009&zoom=5",
+        "apple": "https://maps.apple.com/?ll=31.447612,34.997009&z=5"
+      },
+      "capital": "Jerusalem",
+      "population": 9174520,
+      "area_km2": 20770,
+      "continent": "Asia"
+    },
+    {
+      "name": "Italy",
+      "slug": "italy",
+      "latitude": 42.786668,
+      "longitude": 12.071983,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-italy.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=42.786668,12.071983",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=42.786668&mlon=12.071983&zoom=5",
+        "apple": "https://maps.apple.com/?ll=42.786668,12.071983&z=5"
+      },
+      "capital": "Rome",
+      "population": 58870762,
+      "area_km2": 301340,
+      "continent": "Europe"
+    },
+    {
+      "name": "Jamaica",
+      "slug": "jamaica",
+      "latitude": 18.155226,
+      "longitude": -77.31881,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-jamaica.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=18.155226,-77.31881",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=18.155226&mlon=-77.31881&zoom=5",
+        "apple": "https://maps.apple.com/?ll=18.155226,-77.31881&z=5"
+      },
+      "capital": "Kingston",
+      "population": 2825544,
+      "area_km2": 10991,
+      "continent": "North America"
+    },
+    {
+      "name": "Japan",
+      "slug": "japan",
+      "latitude": 37.551177,
+      "longitude": 137.978348,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-japan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=37.551177,137.978348",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=37.551177&mlon=137.978348&zoom=5",
+        "apple": "https://maps.apple.com/?ll=37.551177,137.978348&z=5"
+      },
+      "capital": "Tokyo",
+      "population": 123294513,
+      "area_km2": 377930,
+      "continent": "Asia"
+    },
+    {
+      "name": "Jordan",
+      "slug": "jordan",
+      "latitude": 31.245576,
+      "longitude": 36.770923,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-jordan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=31.245576,36.770923",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=31.245576&mlon=36.770923&zoom=5",
+        "apple": "https://maps.apple.com/?ll=31.245576,36.770923&z=5"
+      },
+      "capital": "Amman",
+      "population": 10203140,
+      "area_km2": 89342,
+      "continent": "Asia"
+    },
+    {
+      "name": "Kazakhstan",
+      "slug": "kazakhstan",
+      "latitude": 48.155651,
+      "longitude": 67.286999,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-kazakhstan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=48.155651,67.286999",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=48.155651&mlon=67.286999&zoom=5",
+        "apple": "https://maps.apple.com/?ll=48.155651,67.286999&z=5"
+      },
+      "capital": "Astana",
+      "population": 19606633,
+      "area_km2": 2724900,
+      "continent": "Asia"
+    },
+    {
+      "name": "Kenya",
+      "slug": "kenya",
+      "latitude": 0.550766,
+      "longitude": 37.82244,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-kenya.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=0.550766,37.82244",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=0.550766&mlon=37.82244&zoom=5",
+        "apple": "https://maps.apple.com/?ll=0.550766,37.82244&z=5"
+      },
+      "capital": "Nairobi",
+      "population": 55100586,
+      "area_km2": 580367,
+      "continent": "Africa"
+    },
+    {
+      "name": "Kiribati",
+      "slug": "kiribati",
+      "latitude": 0.615187,
+      "longitude": -151.525436,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=0.615187,-151.525436",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=0.615187&mlon=-151.525436&zoom=5",
+        "apple": "https://maps.apple.com/?ll=0.615187,-151.525436&z=5"
+      },
+      "capital": "South Tarawa",
+      "population": 119000,
+      "area_km2": 811,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Kuwait",
+      "slug": "kuwait",
+      "latitude": 29.340042,
+      "longitude": 47.594623,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-kuwait.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=29.340042,47.594623",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=29.340042&mlon=47.594623&zoom=5",
+        "apple": "https://maps.apple.com/?ll=29.340042,47.594623&z=5"
+      },
+      "capital": "Kuwait City",
+      "population": 4310108,
+      "area_km2": 17818,
+      "continent": "Asia"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "slug": "kyrgyzstan",
+      "latitude": 41.457672,
+      "longitude": 74.531796,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-kyrgyzstan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=41.457672,74.531796",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=41.457672&mlon=74.531796&zoom=5",
+        "apple": "https://maps.apple.com/?ll=41.457672,74.531796&z=5"
+      },
+      "capital": "Bishkek",
+      "population": 6735347,
+      "area_km2": 199951,
+      "continent": "Asia"
+    },
+    {
+      "name": "Laos",
+      "slug": "laos",
+      "latitude": 18.502302,
+      "longitude": 103.737872,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-laos.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=18.502302,103.737872",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=18.502302&mlon=103.737872&zoom=5",
+        "apple": "https://maps.apple.com/?ll=18.502302,103.737872&z=5"
+      },
+      "capital": "Vientiane",
+      "population": 7633779,
+      "area_km2": 236800,
+      "continent": "Asia"
+    },
+    {
+      "name": "Latvia",
+      "slug": "latvia",
+      "latitude": 56.85182,
+      "longitude": 24.908622,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-latvia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=56.85182,24.908622",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=56.85182&mlon=24.908622&zoom=5",
+        "apple": "https://maps.apple.com/?ll=56.85182,24.908622&z=5"
+      },
+      "capital": "Riga",
+      "population": 1842226,
+      "area_km2": 64589,
+      "continent": "Europe"
+    },
+    {
+      "name": "Lebanon",
+      "slug": "lebanon",
+      "latitude": 33.920093,
+      "longitude": 35.87983,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-lebanon.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=33.920093,35.87983",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=33.920093&mlon=35.87983&zoom=5",
+        "apple": "https://maps.apple.com/?ll=33.920093,35.87983&z=5"
+      },
+      "capital": "Beirut",
+      "population": 5489739,
+      "area_km2": 10452,
+      "continent": "Asia"
+    },
+    {
+      "name": "Lesotho",
+      "slug": "lesotho",
+      "latitude": -29.57973,
+      "longitude": 28.228623,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-lesotho.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-29.57973,28.228623",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-29.57973&mlon=28.228623&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-29.57973,28.228623&z=5"
+      },
+      "capital": "Maseru",
+      "population": 2330318,
+      "area_km2": 30355,
+      "continent": "Africa"
+    },
+    {
+      "name": "Liberia",
+      "slug": "liberia",
+      "latitude": 6.452233,
+      "longitude": -9.319864,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-liberia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=6.452233,-9.319864",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=6.452233&mlon=-9.319864&zoom=5",
+        "apple": "https://maps.apple.com/?ll=6.452233,-9.319864&z=5"
+      },
+      "capital": "Monrovia",
+      "population": 5418377,
+      "area_km2": 111369,
+      "continent": "Africa"
+    },
+    {
+      "name": "Libya",
+      "slug": "libya",
+      "latitude": 27.030278,
+      "longitude": 18.009605,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-libya.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=27.030278,18.009605",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=27.030278&mlon=18.009605&zoom=5",
+        "apple": "https://maps.apple.com/?ll=27.030278,18.009605&z=5"
+      },
+      "capital": "Tripoli",
+      "population": 7252573,
+      "area_km2": 1759540,
+      "continent": "Africa"
+    },
+    {
+      "name": "Liechtenstein",
+      "slug": "liechtenstein",
+      "latitude": 47.138206,
+      "longitude": 9.5409,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-liechtenstein.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=47.138206,9.5409",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=47.138206&mlon=9.5409&zoom=5",
+        "apple": "https://maps.apple.com/?ll=47.138206,9.5409&z=5"
+      },
+      "capital": "Vaduz",
+      "population": 39584,
+      "area_km2": 160,
+      "continent": "Europe"
+    },
+    {
+      "name": "Lithuania",
+      "slug": "lithuania",
+      "latitude": 55.327024,
+      "longitude": 23.888249,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-lithuania.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=55.327024,23.888249",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=55.327024&mlon=23.888249&zoom=5",
+        "apple": "https://maps.apple.com/?ll=55.327024,23.888249&z=5"
+      },
+      "capital": "Vilnius",
+      "population": 2718352,
+      "area_km2": 65300,
+      "continent": "Europe"
+    },
+    {
+      "name": "Luxembourg",
+      "slug": "luxembourg",
+      "latitude": 49.766824,
+      "longitude": 6.071764,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-luxembourg.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=49.766824,6.071764",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=49.766824&mlon=6.071764&zoom=5",
+        "apple": "https://maps.apple.com/?ll=49.766824,6.071764&z=5"
+      },
+      "capital": "Luxembourg City",
+      "population": 660809,
+      "area_km2": 2586,
+      "continent": "Europe"
+    },
+    {
+      "name": "Madagascar",
+      "slug": "madagascar",
+      "latitude": -19.373168,
+      "longitude": 46.705998,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-madagascar.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-19.373168,46.705998",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-19.373168&mlon=46.705998&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-19.373168,46.705998&z=5"
+      },
+      "capital": "Antananarivo",
+      "population": 28915653,
+      "area_km2": 587041,
+      "continent": "Africa"
+    },
+    {
+      "name": "Malawi",
+      "slug": "malawi",
+      "latitude": -13.217226,
+      "longitude": 34.289908,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-malawi.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-13.217226,34.289908",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-13.217226&mlon=34.289908&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-13.217226,34.289908&z=5"
+      },
+      "capital": "Lilongwe",
+      "population": 20405317,
+      "area_km2": 118484,
+      "continent": "Africa"
+    },
+    {
+      "name": "Malaysia",
+      "slug": "malaysia",
+      "latitude": 3.792393,
+      "longitude": 109.698868,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-malaysia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=3.792393,109.698868",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=3.792393&mlon=109.698868&zoom=5",
+        "apple": "https://maps.apple.com/?ll=3.792393,109.698868&z=5"
+      },
+      "capital": "Kuala Lumpur",
+      "population": 33573874,
+      "area_km2": 329847,
+      "continent": "Asia"
+    },
+    {
+      "name": "Maldives",
+      "slug": "maldives",
+      "latitude": 3.827816,
+      "longitude": 73.302271,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-maldives.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=3.827816,73.302271",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=3.827816&mlon=73.302271&zoom=5",
+        "apple": "https://maps.apple.com/?ll=3.827816,73.302271&z=5"
+      },
+      "capital": "Malé",
+      "population": 521457,
+      "area_km2": 298,
+      "continent": "Asia"
+    },
+    {
+      "name": "Mali",
+      "slug": "mali",
+      "latitude": 17.344163,
+      "longitude": -3.539079,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-mali.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=17.344163,-3.539079",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=17.344163&mlon=-3.539079&zoom=5",
+        "apple": "https://maps.apple.com/?ll=17.344163,-3.539079&z=5"
+      },
+      "capital": "Bamako",
+      "population": 22395489,
+      "area_km2": 1240192,
+      "continent": "Africa"
+    },
+    {
+      "name": "Malta",
+      "slug": "malta",
+      "latitude": 35.921027,
+      "longitude": 14.403754,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-malta.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=35.921027,14.403754",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=35.921027&mlon=14.403754&zoom=5",
+        "apple": "https://maps.apple.com/?ll=35.921027,14.403754&z=5"
+      },
+      "capital": "Valletta",
+      "population": 533286,
+      "area_km2": 316,
+      "continent": "Europe"
+    },
+    {
+      "name": "Marshall Islands",
+      "slug": "marshall-islands",
+      "latitude": 7.114469,
+      "longitude": 170.099531,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-marshall-islands.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=7.114469,170.099531",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=7.114469&mlon=170.099531&zoom=5",
+        "apple": "https://maps.apple.com/?ll=7.114469,170.099531&z=5"
+      },
+      "capital": "Majuro",
+      "population": 42418,
+      "area_km2": 181,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Mauritania",
+      "slug": "mauritania",
+      "latitude": 20.256218,
+      "longitude": -10.343398,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-mauritania.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=20.256218,-10.343398",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=20.256218&mlon=-10.343398&zoom=5",
+        "apple": "https://maps.apple.com/?ll=20.256218,-10.343398&z=5"
+      },
+      "capital": "Nouakchott",
+      "population": 4614974,
+      "area_km2": 1030700,
+      "continent": "Africa"
+    },
+    {
+      "name": "Mauritius",
+      "slug": "mauritius",
+      "latitude": -20.185542,
+      "longitude": 57.849699,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-mauritius.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-20.185542,57.849699",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-20.185542&mlon=57.849699&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-20.185542,57.849699&z=5"
+      },
+      "capital": "Port Louis",
+      "population": 1300557,
+      "area_km2": 2040,
+      "continent": "Africa"
+    },
+    {
+      "name": "Mexico",
+      "slug": "mexico",
+      "latitude": 23.949171,
+      "longitude": -102.530308,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-mexico.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=23.949171,-102.530308",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=23.949171&mlon=-102.530308&zoom=5",
+        "apple": "https://maps.apple.com/?ll=23.949171,-102.530308&z=5"
+      },
+      "capital": "Mexico City",
+      "population": 128455567,
+      "area_km2": 1964375,
+      "continent": "North America"
+    },
+    {
+      "name": "Micronesia",
+      "slug": "micronesia",
+      "latitude": 6.967277,
+      "longitude": 155.260653,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-micronesia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=6.967277,155.260653",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=6.967277&mlon=155.260653&zoom=5",
+        "apple": "https://maps.apple.com/?ll=6.967277,155.260653&z=5"
+      },
+      "capital": "Palikir",
+      "population": 115023,
+      "area_km2": 702,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Moldova",
+      "slug": "moldova",
+      "latitude": 47.195102,
+      "longitude": 28.461397,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-moldova.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=47.195102,28.461397",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=47.195102&mlon=28.461397&zoom=5",
+        "apple": "https://maps.apple.com/?ll=47.195102,28.461397&z=5"
+      },
+      "capital": "Chișinău",
+      "population": 2617820,
+      "area_km2": 33851,
+      "continent": "Europe"
+    },
+    {
+      "name": "Monaco",
+      "slug": "monaco",
+      "latitude": 43.739846,
+      "longitude": 7.398974,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-monaco.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=43.739846,7.398974",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=43.739846&mlon=7.398974&zoom=5",
+        "apple": "https://maps.apple.com/?ll=43.739846,7.398974&z=5"
+      },
+      "capital": "Monaco",
+      "population": 36469,
+      "area_km2": 2,
+      "continent": "Europe"
+    },
+    {
+      "name": "Mongolia",
+      "slug": "mongolia",
+      "latitude": 46.825806,
+      "longitude": 103.056287,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-mongolia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=46.825806,103.056287",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=46.825806&mlon=103.056287&zoom=5",
+        "apple": "https://maps.apple.com/?ll=46.825806,103.056287&z=5"
+      },
+      "capital": "Ulaanbaatar",
+      "population": 3398366,
+      "area_km2": 1564116,
+      "continent": "Asia"
+    },
+    {
+      "name": "Montenegro",
+      "slug": "montenegro",
+      "latitude": 42.785818,
+      "longitude": 19.2385,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-montenegro.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=42.785818,19.2385",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=42.785818&mlon=19.2385&zoom=5",
+        "apple": "https://maps.apple.com/?ll=42.785818,19.2385&z=5"
+      },
+      "capital": "Podgorica",
+      "population": 626485,
+      "area_km2": 13812,
+      "continent": "Europe"
+    },
+    {
+      "name": "Morocco",
+      "slug": "morocco",
+      "latitude": 29.841692,
+      "longitude": -8.396435,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-morocco.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=29.841692,-8.396435",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=29.841692&mlon=-8.396435&zoom=5",
+        "apple": "https://maps.apple.com/?ll=29.841692,-8.396435&z=5"
+      },
+      "capital": "Rabat",
+      "population": 37840044,
+      "area_km2": 446550,
+      "continent": "Africa"
+    },
+    {
+      "name": "Mozambique",
+      "slug": "mozambique",
+      "latitude": -17.268722,
+      "longitude": 35.53789,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-mozambique.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-17.268722,35.53789",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-17.268722&mlon=35.53789&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-17.268722,35.53789&z=5"
+      },
+      "capital": "Maputo",
+      "population": 32790338,
+      "area_km2": 801590,
+      "continent": "Africa"
+    },
+    {
+      "name": "Myanmar",
+      "slug": "myanmar",
+      "latitude": 21.16767,
+      "longitude": 96.48929,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-myanmar.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=21.16767,96.48929",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=21.16767&mlon=96.48929&zoom=5",
+        "apple": "https://maps.apple.com/?ll=21.16767,96.48929&z=5"
+      },
+      "capital": "Naypyidaw",
+      "population": 54409800,
+      "area_km2": 676578,
+      "continent": "Asia"
+    },
+    {
+      "name": "Namibia",
+      "slug": "namibia",
+      "latitude": -22.129247,
+      "longitude": 17.211133,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-namibia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-22.129247,17.211133",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-22.129247&mlon=17.211133&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-22.129247,17.211133&z=5"
+      },
+      "capital": "Windhoek",
+      "population": 2604172,
+      "area_km2": 824292,
+      "continent": "Africa"
+    },
+    {
+      "name": "Nauru",
+      "slug": "nauru",
+      "latitude": -0.520783,
+      "longitude": 166.933132,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-nauru.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-0.520783,166.933132",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-0.520783&mlon=166.933132&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-0.520783,166.933132&z=5"
+      },
+      "capital": "Yaren",
+      "population": 10876,
+      "area_km2": 21,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Nepal",
+      "slug": "nepal",
+      "latitude": 28.247922,
+      "longitude": 83.916253,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-nepal.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=28.247922,83.916253",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=28.247922&mlon=83.916253&zoom=5",
+        "apple": "https://maps.apple.com/?ll=28.247922,83.916253&z=5"
+      },
+      "capital": "Kathmandu",
+      "population": 30034989,
+      "area_km2": 147181,
+      "continent": "Asia"
+    },
+    {
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "latitude": 52.069791,
+      "longitude": 5.216814,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-netherlands.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=52.069791,5.216814",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=52.069791&mlon=5.216814&zoom=5",
+        "apple": "https://maps.apple.com/?ll=52.069791,5.216814&z=5"
+      },
+      "capital": "Amsterdam",
+      "population": 17890323,
+      "area_km2": 41543,
+      "continent": "Europe"
+    },
+    {
+      "name": "New Zealand",
+      "slug": "new-zealand",
+      "latitude": -41.829364,
+      "longitude": 171.470705,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-new-zealand.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-41.829364,171.470705",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-41.829364&mlon=171.470705&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-41.829364,171.470705&z=5"
+      },
+      "capital": "Wellington",
+      "population": 5123800,
+      "area_km2": 270467,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Nicaragua",
+      "slug": "nicaragua",
+      "latitude": 12.845495,
+      "longitude": -85.03341,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-nicaragua.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=12.845495,-85.03341",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=12.845495&mlon=-85.03341&zoom=5",
+        "apple": "https://maps.apple.com/?ll=12.845495,-85.03341&z=5"
+      },
+      "capital": "Managua",
+      "population": 6948392,
+      "area_km2": 130373,
+      "continent": "North America"
+    },
+    {
+      "name": "Niger",
+      "slug": "niger",
+      "latitude": 17.418464,
+      "longitude": 9.386034,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-niger.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=17.418464,9.386034",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=17.418464&mlon=9.386034&zoom=5",
+        "apple": "https://maps.apple.com/?ll=17.418464,9.386034&z=5"
+      },
+      "capital": "Niamey",
+      "population": 26207977,
+      "area_km2": 1267000,
+      "continent": "Africa"
+    },
+    {
+      "name": "Nigeria",
+      "slug": "nigeria",
+      "latitude": 9.595315,
+      "longitude": 8.091239,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-nigeria.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=9.595315,8.091239",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=9.595315&mlon=8.091239&zoom=5",
+        "apple": "https://maps.apple.com/?ll=9.595315,8.091239&z=5"
+      },
+      "capital": "Abuja",
+      "population": 223804632,
+      "area_km2": 923768,
+      "continent": "Africa"
+    },
+    {
+      "name": "North Korea",
+      "slug": "north-korea",
+      "latitude": 40.150643,
+      "longitude": 127.183778,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-north-korea.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=40.150643,127.183778",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=40.150643&mlon=127.183778&zoom=5",
+        "apple": "https://maps.apple.com/?ll=40.150643,127.183778&z=5"
+      },
+      "capital": "Pyongyang",
+      "population": 25971909,
+      "area_km2": 120538,
+      "continent": "Asia"
+    },
+    {
+      "name": "North Macedonia",
+      "slug": "north-macedonia",
+      "latitude": 41.595005,
+      "longitude": 21.68383,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-north-macedonia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=41.595005,21.68383",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=41.595005&mlon=21.68383&zoom=5",
+        "apple": "https://maps.apple.com/?ll=41.595005,21.68383&z=5"
+      },
+      "capital": "Skopje",
+      "population": 2093599,
+      "area_km2": 25713,
+      "continent": "Europe"
+    },
+    {
+      "name": "Norway",
+      "slug": "norway",
+      "latitude": 68.794273,
+      "longitude": 15.4096,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-norway.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=68.794273,15.4096",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=68.794273&mlon=15.4096&zoom=5",
+        "apple": "https://maps.apple.com/?ll=68.794273,15.4096&z=5"
+      },
+      "capital": "Oslo",
+      "population": 5474360,
+      "area_km2": 385207,
+      "continent": "Europe"
+    },
+    {
+      "name": "Oman",
+      "slug": "oman",
+      "latitude": 20.601918,
+      "longitude": 56.092661,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-oman.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=20.601918,56.092661",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=20.601918&mlon=56.092661&zoom=5",
+        "apple": "https://maps.apple.com/?ll=20.601918,56.092661&z=5"
+      },
+      "capital": "Muscat",
+      "population": 4576298,
+      "area_km2": 309500,
+      "continent": "Asia"
+    },
+    {
+      "name": "Pakistan",
+      "slug": "pakistan",
+      "latitude": 29.948497,
+      "longitude": 69.341343,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-pakistan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=29.948497,69.341343",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=29.948497&mlon=69.341343&zoom=5",
+        "apple": "https://maps.apple.com/?ll=29.948497,69.341343&z=5"
+      },
+      "capital": "Islamabad",
+      "population": 231402117,
+      "area_km2": 881913,
+      "continent": "Asia"
+    },
+    {
+      "name": "Palau",
+      "slug": "palau",
+      "latitude": 7.197636,
+      "longitude": 134.348033,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-palau.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=7.197636,134.348033",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=7.197636&mlon=134.348033&zoom=5",
+        "apple": "https://maps.apple.com/?ll=7.197636,134.348033&z=5"
+      },
+      "capital": "Ngerulmud",
+      "population": 18024,
+      "area_km2": 459,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Palestine",
+      "slug": "palestine",
+      "latitude": 31.952162,
+      "longitude": 35.233154,
+      "capital": "Ramallah",
+      "population": 5371230,
+      "area_km2": 6220,
+      "continent": "Asia",
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-palestine.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=31.952162,35.233154",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=31.952162&mlon=35.233154&zoom=5",
+        "apple": "https://maps.apple.com/?ll=31.952162,35.233154&z=5"
+      }
+    },
+    {
+      "name": "Panama",
+      "slug": "panama",
+      "latitude": 8.514557,
+      "longitude": -80.121295,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-panama.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=8.514557,-80.121295",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=8.514557&mlon=-80.121295&zoom=5",
+        "apple": "https://maps.apple.com/?ll=8.514557,-80.121295&z=5"
+      },
+      "capital": "Panama City",
+      "population": 4351267,
+      "area_km2": 75417,
+      "continent": "North America"
+    },
+    {
+      "name": "Papua New Guinea",
+      "slug": "papua-new-guinea",
+      "latitude": -6.470121,
+      "longitude": 145.231524,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-papua-new-guinea.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-6.470121,145.231524",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-6.470121&mlon=145.231524&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-6.470121,145.231524&z=5"
+      },
+      "capital": "Port Moresby",
+      "population": 10329931,
+      "area_km2": 462840,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "latitude": -23.227519,
+      "longitude": -58.398423,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-paraguay.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-23.227519,-58.398423",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-23.227519&mlon=-58.398423&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-23.227519,-58.398423&z=5"
+      },
+      "capital": "Asunción",
+      "population": 7359000,
+      "area_km2": 406752,
+      "continent": "South America"
+    },
+    {
+      "name": "Peru",
+      "slug": "peru",
+      "latitude": -9.154388,
+      "longitude": -74.378065,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-peru.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-9.154388,-74.378065",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-9.154388&mlon=-74.378065&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-9.154388,-74.378065&z=5"
+      },
+      "capital": "Lima",
+      "population": 33359418,
+      "area_km2": 1285216,
+      "continent": "South America"
+    },
+    {
+      "name": "Philippines",
+      "slug": "philippines",
+      "latitude": 11.76275,
+      "longitude": 122.874682,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-philippines.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=11.76275,122.874682",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=11.76275&mlon=122.874682&zoom=5",
+        "apple": "https://maps.apple.com/?ll=11.76275,122.874682&z=5"
+      },
+      "capital": "Manila",
+      "population": 117337368,
+      "area_km2": 300000,
+      "continent": "Asia"
+    },
+    {
+      "name": "Poland",
+      "slug": "poland",
+      "latitude": 52.124772,
+      "longitude": 19.394322,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-poland.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=52.124772,19.394322",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=52.124772&mlon=19.394322&zoom=5",
+        "apple": "https://maps.apple.com/?ll=52.124772,19.394322&z=5"
+      },
+      "capital": "Warsaw",
+      "population": 38307726,
+      "area_km2": 312696,
+      "continent": "Europe"
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "latitude": 39.587147,
+      "longitude": -8.590837,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-portugal.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=39.587147,-8.590837",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=39.587147&mlon=-8.590837&zoom=5",
+        "apple": "https://maps.apple.com/?ll=39.587147,-8.590837&z=5"
+      },
+      "capital": "Lisbon",
+      "population": 10247605,
+      "area_km2": 92212,
+      "continent": "Europe"
+    },
+    {
+      "name": "Qatar",
+      "slug": "qatar",
+      "latitude": 25.313075,
+      "longitude": 51.186831,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-qatar.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=25.313075,51.186831",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=25.313075&mlon=51.186831&zoom=5",
+        "apple": "https://maps.apple.com/?ll=25.313075,51.186831&z=5"
+      },
+      "capital": "Doha",
+      "population": 2695122,
+      "area_km2": 11586,
+      "continent": "Asia"
+    },
+    {
+      "name": "Romania",
+      "slug": "romania",
+      "latitude": 45.853464,
+      "longitude": 24.972942,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-romania.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=45.853464,24.972942",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=45.853464&mlon=24.972942&zoom=5",
+        "apple": "https://maps.apple.com/?ll=45.853464,24.972942&z=5"
+      },
+      "capital": "Bucharest",
+      "population": 19659267,
+      "area_km2": 238397,
+      "continent": "Europe"
+    },
+    {
+      "name": "Russia",
+      "slug": "russia",
+      "latitude": 61.966853,
+      "longitude": 96.627588,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-russia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=61.966853,96.627588",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=61.966853&mlon=96.627588&zoom=5",
+        "apple": "https://maps.apple.com/?ll=61.966853,96.627588&z=5"
+      },
+      "capital": "Moscow",
+      "population": 144444359,
+      "area_km2": 17098242,
+      "continent": "Europe/Asia"
+    },
+    {
+      "name": "Rwanda",
+      "slug": "rwanda",
+      "latitude": -1.992751,
+      "longitude": 29.919061,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-rwanda.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-1.992751,29.919061",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-1.992751&mlon=29.919061&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-1.992751,29.919061&z=5"
+      },
+      "capital": "Kigali",
+      "population": 13776698,
+      "area_km2": 26338,
+      "continent": "Africa"
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "slug": "saint-kitts-and-nevis",
+      "latitude": 17.271042,
+      "longitude": -62.698545,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-saint-kitts-and-nevis.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=17.271042,-62.698545",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=17.271042&mlon=-62.698545&zoom=5",
+        "apple": "https://maps.apple.com/?ll=17.271042,-62.698545&z=5"
+      },
+      "capital": "Basseterre",
+      "population": 53544,
+      "area_km2": 261,
+      "continent": "North America"
+    },
+    {
+      "name": "Saint Lucia",
+      "slug": "saint-lucia",
+      "latitude": 13.902671,
+      "longitude": -60.970316,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-saint-lucia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=13.902671,-60.970316",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=13.902671&mlon=-60.970316&zoom=5",
+        "apple": "https://maps.apple.com/?ll=13.902671,-60.970316&z=5"
+      },
+      "capital": "Castries",
+      "population": 180251,
+      "area_km2": 616,
+      "continent": "North America"
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "slug": "saint-vincent-and-the-grenadines",
+      "latitude": 13.216216,
+      "longitude": -61.203353,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-saint-vincent-and-the-grenadines.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=13.216216,-61.203353",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=13.216216&mlon=-61.203353&zoom=5",
+        "apple": "https://maps.apple.com/?ll=13.216216,-61.203353&z=5"
+      },
+      "capital": "Kingstown",
+      "population": 110589,
+      "area_km2": 389,
+      "continent": "North America"
+    },
+    {
+      "name": "Samoa",
+      "slug": "samoa",
+      "latitude": -13.754596,
+      "longitude": -172.161249,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-samoa.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-13.754596,-172.161249",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-13.754596&mlon=-172.161249&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-13.754596,-172.161249&z=5"
+      },
+      "capital": "Apia",
+      "population": 222382,
+      "area_km2": 2831,
+      "continent": "Oceania"
+    },
+    {
+      "name": "San Marino",
+      "slug": "san-marino",
+      "latitude": 43.936466,
+      "longitude": 12.442223,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-san-marino.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=43.936466,12.442223",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=43.936466&mlon=12.442223&zoom=5",
+        "apple": "https://maps.apple.com/?ll=43.936466,12.442223&z=5"
+      },
+      "capital": "San Marino",
+      "population": 33745,
+      "area_km2": 61,
+      "continent": "Europe"
+    },
+    {
+      "name": "Sao Tome and Principe",
+      "slug": "sao-tome-and-principe",
+      "latitude": 0.444259,
+      "longitude": 6.726442,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-sao-tome-and-principe.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=0.444259,6.726442",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=0.444259&mlon=6.726442&zoom=5",
+        "apple": "https://maps.apple.com/?ll=0.444259,6.726442&z=5"
+      },
+      "capital": "São Tomé",
+      "population": 229359,
+      "area_km2": 964,
+      "continent": "Africa"
+    },
+    {
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "latitude": 24.122327,
+      "longitude": 44.536864,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-saudi-arabia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=24.122327,44.536864",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=24.122327&mlon=44.536864&zoom=5",
+        "apple": "https://maps.apple.com/?ll=24.122327,44.536864&z=5"
+      },
+      "capital": "Riyadh",
+      "population": 36947025,
+      "area_km2": 2149690,
+      "continent": "Asia"
+    },
+    {
+      "name": "Senegal",
+      "slug": "senegal",
+      "latitude": 14.367789,
+      "longitude": -14.471306,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-senegal.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=14.367789,-14.471306",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=14.367789&mlon=-14.471306&zoom=5",
+        "apple": "https://maps.apple.com/?ll=14.367789,-14.471306&z=5"
+      },
+      "capital": "Dakar",
+      "population": 17763163,
+      "area_km2": 196722,
+      "continent": "Africa"
+    },
+    {
+      "name": "Serbia",
+      "slug": "serbia",
+      "latitude": 44.222148,
+      "longitude": 20.789252,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-serbia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=44.222148,20.789252",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=44.222148&mlon=20.789252&zoom=5",
+        "apple": "https://maps.apple.com/?ll=44.222148,20.789252&z=5"
+      },
+      "capital": "Belgrade",
+      "population": 6834326,
+      "area_km2": 88361,
+      "continent": "Europe"
+    },
+    {
+      "name": "Seychelles",
+      "slug": "seychelles",
+      "latitude": -6.489978,
+      "longitude": 52.062316,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-seychelles.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-6.489978,52.062316",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-6.489978&mlon=52.062316&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-6.489978,52.062316&z=5"
+      },
+      "capital": "Victoria",
+      "population": 107118,
+      "area_km2": 452,
+      "continent": "Africa"
+    },
+    {
+      "name": "Sierra Leone",
+      "slug": "sierra-leone",
+      "latitude": 8.563086,
+      "longitude": -11.795016,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-sierra-leone.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=8.563086,-11.795016",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=8.563086&mlon=-11.795016&zoom=5",
+        "apple": "https://maps.apple.com/?ll=8.563086,-11.795016&z=5"
+      },
+      "capital": "Freetown",
+      "population": 8791092,
+      "area_km2": 71740,
+      "continent": "Africa"
+    },
+    {
+      "name": "Singapore",
+      "slug": "singapore",
+      "latitude": 1.358921,
+      "longitude": 103.813468,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-singapore.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=1.358921,103.813468",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=1.358921&mlon=103.813468&zoom=5",
+        "apple": "https://maps.apple.com/?ll=1.358921,103.813468&z=5"
+      },
+      "capital": "Singapore",
+      "population": 5637022,
+      "area_km2": 733,
+      "continent": "Asia"
+    },
+    {
+      "name": "Slovakia",
+      "slug": "slovakia",
+      "latitude": 48.704935,
+      "longitude": 19.480383,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-slovakia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=48.704935,19.480383",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=48.704935&mlon=19.480383&zoom=5",
+        "apple": "https://maps.apple.com/?ll=48.704935,19.480383&z=5"
+      },
+      "capital": "Bratislava",
+      "population": 5460185,
+      "area_km2": 49035,
+      "continent": "Europe"
+    },
+    {
+      "name": "Slovenia",
+      "slug": "slovenia",
+      "latitude": 46.116119,
+      "longitude": 14.808104,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-slovenia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=46.116119,14.808104",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=46.116119&mlon=14.808104&zoom=5",
+        "apple": "https://maps.apple.com/?ll=46.116119,14.808104&z=5"
+      },
+      "capital": "Ljubljana",
+      "population": 2119411,
+      "area_km2": 20273,
+      "continent": "Europe"
+    },
+    {
+      "name": "Solomon Islands",
+      "slug": "solomon-islands",
+      "latitude": -8.909583,
+      "longitude": 159.638095,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-solomon-islands.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-8.909583,159.638095",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-8.909583&mlon=159.638095&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-8.909583,159.638095&z=5"
+      },
+      "capital": "Honiara",
+      "population": 740424,
+      "area_km2": 28896,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Somalia",
+      "slug": "somalia",
+      "latitude": 4.748837,
+      "longitude": 45.706144,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-somalia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=4.748837,45.706144",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=4.748837&mlon=45.706144&zoom=5",
+        "apple": "https://maps.apple.com/?ll=4.748837,45.706144&z=5"
+      },
+      "capital": "Mogadishu",
+      "population": 18143378,
+      "area_km2": 637657,
+      "continent": "Africa"
+    },
+    {
+      "name": "South Africa",
+      "slug": "south-africa",
+      "latitude": -29.015029,
+      "longitude": 25.163341,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-south-africa.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-29.015029,25.163341",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-29.015029&mlon=25.163341&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-29.015029,25.163341&z=5"
+      },
+      "capital": "Pretoria",
+      "population": 59893885,
+      "area_km2": 1221037,
+      "continent": "Africa"
+    },
+    {
+      "name": "South Korea",
+      "slug": "south-korea",
+      "latitude": 36.373353,
+      "longitude": 127.819094,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-south-korea.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=36.373353,127.819094",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=36.373353&mlon=127.819094&zoom=5",
+        "apple": "https://maps.apple.com/?ll=36.373353,127.819094&z=5"
+      },
+      "capital": "Seoul",
+      "population": 51744876,
+      "area_km2": 100210,
+      "continent": "Asia"
+    },
+    {
+      "name": "South Sudan",
+      "slug": "south-sudan",
+      "latitude": 7.283531,
+      "longitude": 30.30112,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-south-sudan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=7.283531,30.30112",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=7.283531&mlon=30.30112&zoom=5",
+        "apple": "https://maps.apple.com/?ll=7.283531,30.30112&z=5"
+      },
+      "capital": "Juba",
+      "population": 10748272,
+      "area_km2": 619745,
+      "continent": "Africa"
+    },
+    {
+      "name": "Spain",
+      "slug": "spain",
+      "latitude": 40.227234,
+      "longitude": -3.652637,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-spain.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=40.227234,-3.652637",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=40.227234&mlon=-3.652637&zoom=5",
+        "apple": "https://maps.apple.com/?ll=40.227234,-3.652637&z=5"
+      },
+      "capital": "Madrid",
+      "population": 47519628,
+      "area_km2": 505990,
+      "continent": "Europe"
+    },
+    {
+      "name": "Sri Lanka",
+      "slug": "sri-lanka",
+      "latitude": 7.615915,
+      "longitude": 80.703163,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-sri-lanka.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=7.615915,80.703163",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=7.615915&mlon=80.703163&zoom=5",
+        "apple": "https://maps.apple.com/?ll=7.615915,80.703163&z=5"
+      },
+      "capital": "Sri Jayawardenepura Kotte",
+      "population": 22037000,
+      "area_km2": 65610,
+      "continent": "Asia"
+    },
+    {
+      "name": "Sudan",
+      "slug": "sudan",
+      "latitude": 15.980242,
+      "longitude": 29.935402,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-sudan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.980242,29.935402",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.980242&mlon=29.935402&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.980242,29.935402&z=5"
+      },
+      "capital": "Khartoum",
+      "population": 46870000,
+      "area_km2": 1861484,
+      "continent": "Africa"
+    },
+    {
+      "name": "Suriname",
+      "slug": "suriname",
+      "latitude": 4.131245,
+      "longitude": -55.911071,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-suriname.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=4.131245,-55.911071",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=4.131245&mlon=-55.911071&zoom=5",
+        "apple": "https://maps.apple.com/?ll=4.131245,-55.911071&z=5"
+      },
+      "capital": "Paramaribo",
+      "population": 618040,
+      "area_km2": 163820,
+      "continent": "South America"
+    },
+    {
+      "name": "Sweden",
+      "slug": "sweden",
+      "latitude": 62.7771,
+      "longitude": 16.754466,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-sweden.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=62.7771,16.754466",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=62.7771&mlon=16.754466&zoom=5",
+        "apple": "https://maps.apple.com/?ll=62.7771,16.754466&z=5"
+      },
+      "capital": "Stockholm",
+      "population": 10521556,
+      "area_km2": 450295,
+      "continent": "Europe"
+    },
+    {
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "latitude": 46.798957,
+      "longitude": 8.215354,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-switzerland.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=46.798957,8.215354",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=46.798957&mlon=8.215354&zoom=5",
+        "apple": "https://maps.apple.com/?ll=46.798957,8.215354&z=5"
+      },
+      "capital": "Bern",
+      "population": 8812728,
+      "area_km2": 41285,
+      "continent": "Europe"
+    },
+    {
+      "name": "Syria",
+      "slug": "syria",
+      "latitude": 35.023003,
+      "longitude": 38.504565,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-syria.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=35.023003,38.504565",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=35.023003&mlon=38.504565&zoom=5",
+        "apple": "https://maps.apple.com/?ll=35.023003,38.504565&z=5"
+      },
+      "capital": "Damascus",
+      "population": 21324367,
+      "area_km2": 185180,
+      "continent": "Asia"
+    },
+    {
+      "name": "Taiwan",
+      "slug": "taiwan",
+      "latitude": 23.752985,
+      "longitude": 120.949875,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-taiwan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=23.752985,120.949875",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=23.752985&mlon=120.949875&zoom=5",
+        "apple": "https://maps.apple.com/?ll=23.752985,120.949875&z=5"
+      },
+      "capital": "Taipei",
+      "population": 23420000,
+      "area_km2": 36193,
+      "continent": "Asia"
+    },
+    {
+      "name": "Tajikistan",
+      "slug": "tajikistan",
+      "latitude": 38.529886,
+      "longitude": 71.015834,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-tajikistan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=38.529886,71.015834",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=38.529886&mlon=71.015834&zoom=5",
+        "apple": "https://maps.apple.com/?ll=38.529886,71.015834&z=5"
+      },
+      "capital": "Dushanbe",
+      "population": 10143543,
+      "area_km2": 143100,
+      "continent": "Asia"
+    },
+    {
+      "name": "Tanzania",
+      "slug": "tanzania",
+      "latitude": -6.275097,
+      "longitude": 34.813586,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-tanzania.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-6.275097,34.813586",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-6.275097&mlon=34.813586&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-6.275097,34.813586&z=5"
+      },
+      "capital": "Dodoma",
+      "population": 65497748,
+      "area_km2": 945087,
+      "continent": "Africa"
+    },
+    {
+      "name": "Thailand",
+      "slug": "thailand",
+      "latitude": 15.1144,
+      "longitude": 101.003333,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-thailand.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.1144,101.003333",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.1144&mlon=101.003333&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.1144,101.003333&z=5"
+      },
+      "capital": "Bangkok",
+      "population": 71801279,
+      "area_km2": 513120,
+      "continent": "Asia"
+    },
+    {
+      "name": "Timor-Leste",
+      "slug": "timor-leste",
+      "latitude": -8.823779,
+      "longitude": 125.851076,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-timor-leste.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-8.823779,125.851076",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-8.823779&mlon=125.851076&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-8.823779,125.851076&z=5"
+      },
+      "capital": "Dili",
+      "population": 1360596,
+      "area_km2": 14874,
+      "continent": "Asia"
+    },
+    {
+      "name": "Togo",
+      "slug": "togo",
+      "latitude": 8.526788,
+      "longitude": 0.962272,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-togo.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=8.526788,0.962272",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=8.526788&mlon=0.962272&zoom=5",
+        "apple": "https://maps.apple.com/?ll=8.526788,0.962272&z=5"
+      },
+      "capital": "Lomé",
+      "population": 8848699,
+      "area_km2": 56785,
+      "continent": "Africa"
+    },
+    {
+      "name": "Tonga",
+      "slug": "tonga",
+      "latitude": -20.066556,
+      "longitude": -174.868512,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-tonga.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-20.066556,-174.868512",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-20.066556&mlon=-174.868512&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-20.066556,-174.868512&z=5"
+      },
+      "capital": "Nuku'alofa",
+      "population": 99532,
+      "area_km2": 747,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "slug": "trinidad-and-tobago",
+      "latitude": 10.46883,
+      "longitude": -61.25845,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-trinidad-and-tobago.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=10.46883,-61.25845",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=10.46883&mlon=-61.25845&zoom=5",
+        "apple": "https://maps.apple.com/?ll=10.46883,-61.25845&z=5"
+      },
+      "capital": "Port of Spain",
+      "population": 1534937,
+      "area_km2": 5130,
+      "continent": "North America"
+    },
+    {
+      "name": "Tunisia",
+      "slug": "tunisia",
+      "latitude": 34.119405,
+      "longitude": 9.554626,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-tunisia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=34.119405,9.554626",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=34.119405&mlon=9.554626&zoom=5",
+        "apple": "https://maps.apple.com/?ll=34.119405,9.554626&z=5"
+      },
+      "capital": "Tunis",
+      "population": 11976182,
+      "area_km2": 163610,
+      "continent": "Africa"
+    },
+    {
+      "name": "Turkmenistan",
+      "slug": "turkmenistan",
+      "latitude": 39.115934,
+      "longitude": 59.375961,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-turkmenistan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=39.115934,59.375961",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=39.115934&mlon=59.375961&zoom=5",
+        "apple": "https://maps.apple.com/?ll=39.115934,59.375961&z=5"
+      },
+      "capital": "Ashgabat",
+      "population": 6341855,
+      "area_km2": 488100,
+      "continent": "Asia"
+    },
+    {
+      "name": "Tuvalu",
+      "slug": "tuvalu",
+      "latitude": -7.759093,
+      "longitude": 178.520378,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-tuvalu.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-7.759093,178.520378",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-7.759093&mlon=178.520378&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-7.759093,178.520378&z=5"
+      },
+      "capital": "Funafuti",
+      "population": 11792,
+      "area_km2": 26,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Türkiye",
+      "slug": "turkiye",
+      "latitude": 39.245472,
+      "longitude": 35.487361,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-turkiye.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=39.245472,35.487361",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=39.245472&mlon=35.487361&zoom=5",
+        "apple": "https://maps.apple.com/?ll=39.245472,35.487361&z=5"
+      },
+      "capital": "Ankara",
+      "population": 85279553,
+      "area_km2": 783562,
+      "continent": "Asia/Europe"
+    },
+    {
+      "name": "Uganda",
+      "slug": "uganda",
+      "latitude": 1.275691,
+      "longitude": 32.36704,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-uganda.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=1.275691,32.36704",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=1.275691&mlon=32.36704&zoom=5",
+        "apple": "https://maps.apple.com/?ll=1.275691,32.36704&z=5"
+      },
+      "capital": "Kampala",
+      "population": 47249585,
+      "area_km2": 241038,
+      "continent": "Africa"
+    },
+    {
+      "name": "Ukraine",
+      "slug": "ukraine",
+      "latitude": 49.160078,
+      "longitude": 31.255306,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-ukraine.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=49.160078,31.255306",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=49.160078&mlon=31.255306&zoom=5",
+        "apple": "https://maps.apple.com/?ll=49.160078,31.255306&z=5"
+      },
+      "capital": "Kyiv",
+      "population": 43531422,
+      "area_km2": 603550,
+      "continent": "Europe"
+    },
+    {
+      "name": "United Arab Emirates",
+      "slug": "united-arab-emirates",
+      "latitude": 23.907828,
+      "longitude": 54.303746,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-united-arab-emirates.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=23.907828,54.303746",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=23.907828&mlon=54.303746&zoom=5",
+        "apple": "https://maps.apple.com/?ll=23.907828,54.303746&z=5"
+      },
+      "capital": "Abu Dhabi",
+      "population": 9890402,
+      "area_km2": 83600,
+      "continent": "Asia"
+    },
+    {
+      "name": "United Kingdom",
+      "slug": "united-kingdom",
+      "latitude": 54.147048,
+      "longitude": -2.886952,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-united-kingdom.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=54.147048,-2.886952",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=54.147048&mlon=-2.886952&zoom=5",
+        "apple": "https://maps.apple.com/?ll=54.147048,-2.886952&z=5"
+      },
+      "capital": "London",
+      "population": 67736802,
+      "area_km2": 242495,
+      "continent": "Europe"
+    },
+    {
+      "name": "United States",
+      "slug": "united-states",
+      "latitude": 39.833333,
+      "longitude": -98.583333,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-united-states.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=39.833333,-98.583333",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=39.833333&mlon=-98.583333&zoom=5",
+        "apple": "https://maps.apple.com/?ll=39.833333,-98.583333&z=5"
+      },
+      "capital": "Washington, D.C.",
+      "population": 335893238,
+      "area_km2": 9833517,
+      "continent": "North America"
+    },
+    {
+      "name": "Uruguay",
+      "slug": "uruguay",
+      "latitude": -32.798251,
+      "longitude": -56.01713,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-uruguay.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-32.798251,-56.01713",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-32.798251&mlon=-56.01713&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-32.798251,-56.01713&z=5"
+      },
+      "capital": "Montevideo",
+      "population": 3517000,
+      "area_km2": 176215,
+      "continent": "South America"
+    },
+    {
+      "name": "Uzbekistan",
+      "slug": "uzbekistan",
+      "latitude": 41.755984,
+      "longitude": 63.140411,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-uzbekistan.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=41.755984,63.140411",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=41.755984&mlon=63.140411&zoom=5",
+        "apple": "https://maps.apple.com/?ll=41.755984,63.140411&z=5"
+      },
+      "capital": "Tashkent",
+      "population": 36936100,
+      "area_km2": 447400,
+      "continent": "Asia"
+    },
+    {
+      "name": "Vanuatu",
+      "slug": "vanuatu",
+      "latitude": -16.201268,
+      "longitude": 167.700844,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-vanuatu.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-16.201268,167.700844",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-16.201268&mlon=167.700844&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-16.201268,167.700844&z=5"
+      },
+      "capital": "Port Vila",
+      "population": 334506,
+      "area_km2": 12189,
+      "continent": "Oceania"
+    },
+    {
+      "name": "Vatican City",
+      "slug": "vatican-city",
+      "latitude": 41.903314,
+      "longitude": 12.453418,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-vatican-city.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=41.903314,12.453418",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=41.903314&mlon=12.453418&zoom=5",
+        "apple": "https://maps.apple.com/?ll=41.903314,12.453418&z=5"
+      },
+      "capital": "Vatican City",
+      "population": 800,
+      "area_km2": 0.44,
+      "continent": "Europe"
+    },
+    {
+      "name": "Venezuela",
+      "slug": "venezuela",
+      "latitude": 7.127732,
+      "longitude": -66.16884,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-venezuela.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=7.127732,-66.16884",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=7.127732&mlon=-66.16884&zoom=5",
+        "apple": "https://maps.apple.com/?ll=7.127732,-66.16884&z=5"
+      },
+      "capital": "Caracas",
+      "population": 28838499,
+      "area_km2": 912050,
+      "continent": "South America"
+    },
+    {
+      "name": "Vietnam",
+      "slug": "vietnam",
+      "latitude": 16.642183,
+      "longitude": 106.300935,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-vietnam.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=16.642183,106.300935",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=16.642183&mlon=106.300935&zoom=5",
+        "apple": "https://maps.apple.com/?ll=16.642183,106.300935&z=5"
+      },
+      "capital": "Hanoi",
+      "population": 97468029,
+      "area_km2": 331212,
+      "continent": "Asia"
+    },
+    {
+      "name": "Yemen",
+      "slug": "yemen",
+      "latitude": 15.905421,
+      "longitude": 47.590602,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-yemen.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=15.905421,47.590602",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=15.905421&mlon=47.590602&zoom=5",
+        "apple": "https://maps.apple.com/?ll=15.905421,47.590602&z=5"
+      },
+      "capital": "Sana'a",
+      "population": 34449825,
+      "area_km2": 527968,
+      "continent": "Asia"
+    },
+    {
+      "name": "Zambia",
+      "slug": "zambia",
+      "latitude": -13.46011,
+      "longitude": 27.774212,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-zambia.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-13.46011,27.774212",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-13.46011&mlon=27.774212&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-13.46011,27.774212&z=5"
+      },
+      "capital": "Lusaka",
+      "population": 20569738,
+      "area_km2": 752618,
+      "continent": "Africa"
+    },
+    {
+      "name": "Zimbabwe",
+      "slug": "zimbabwe",
+      "latitude": -19.002537,
+      "longitude": 29.851885,
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-zimbabwe.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=-19.002537,29.851885",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=-19.002537&mlon=29.851885&zoom=5",
+        "apple": "https://maps.apple.com/?ll=-19.002537,29.851885&z=5"
+      },
+      "capital": "Harare",
+      "population": 16320537,
+      "area_km2": 390757,
+      "continent": "Africa"
+    }
+  ]
+}
