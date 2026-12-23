@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Middle of Countries: Geographic Centers (Centroids) of All Countries"
+authors:
+  - name: "Middle of Countries"
+doi: "10.5281/zenodo.25569462"
+date-released: "2026-12-23"
+url: "https://middleofcountries.github.io/world-centroids-api/"
+repository-code: "https://github.com/middleofcountries/world-centroids-api"
+license: MIT
+keywords:
+  - geographic center
+  - centroid
+  - countries
+  - coordinates
+  - WGS84
+  - open data
+  - GIS
